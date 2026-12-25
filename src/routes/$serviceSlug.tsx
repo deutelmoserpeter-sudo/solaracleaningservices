@@ -142,7 +142,10 @@ function ServicePage() {
                   {service.fitPoints?.map((item) => <li key={item}><Check size={18} /> <span>{item}</span></li>)}
                 </ul>
                 {service.quoteNotice ? (
-                  <a className="button button-dark" href="tel:+17275948636">CONTACT FOR A QUOTE <ArrowRight size={18} /></a>
+                  <div className="service-quote-actions">
+                    <a className="button button-dark" href={`/request-a-quote?service=${encodeURIComponent(service.title)}`}>REQUEST A QUOTE <ArrowRight size={18} /></a>
+                    <a className="quote-inline-link" href="tel:+17275948636">Or call (727) 594-8636</a>
+                  </div>
                 ) : (
                   <a className="button button-dark" href="/book-now">GET AN INSTANT QUOTE <ArrowRight size={18} /></a>
                 )}

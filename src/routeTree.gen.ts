@@ -9,29 +9,39 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as ServiceAreasRouteImport } from './routes/service-areas'
+import { Route as RequestAQuoteRouteImport } from './routes/request-a-quote'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as BookNowRouteImport } from './routes/book-now'
 import { Route as ApplyRouteImport } from './routes/apply'
 import { Route as AboutRouteImport } from './routes/about'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ServiceSlugRouteImport } from './routes/$serviceSlug'
-import { Route as ServiceAreasRouteImport } from './routes/service-areas'
+import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogPostSlugRouteImport } from './routes/blog.$postSlug'
 
-const BlogIndexRoute = BlogIndexRouteImport.update({
-  id: '/blog/',
-  path: '/blog/',
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogPostSlugRoute = BlogPostSlugRouteImport.update({
-  id: '/blog/$postSlug',
-  path: '/blog/$postSlug',
+const ServiceAreasRoute = ServiceAreasRouteImport.update({
+  id: '/service-areas',
+  path: '/service-areas',
   getParentRoute: () => rootRouteImport,
 } as any)
-
+const RequestAQuoteRoute = RequestAQuoteRouteImport.update({
+  id: '/request-a-quote',
+  path: '/request-a-quote',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FaqRoute = FaqRouteImport.update({
   id: '/faq',
   path: '/faq',
@@ -52,115 +62,151 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ServiceSlugRoute = ServiceSlugRouteImport.update({
   id: '/$serviceSlug',
   path: '/$serviceSlug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServiceAreasRoute = ServiceAreasRouteImport.update({
-  id: '/service-areas',
-  path: '/service-areas',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogPostSlugRoute = BlogPostSlugRouteImport.update({
+  id: '/blog/$postSlug',
+  path: '/blog/$postSlug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/$serviceSlug': typeof ServiceSlugRoute
   '/about': typeof AboutRoute
   '/apply': typeof ApplyRoute
   '/book-now': typeof BookNowRoute
   '/faq': typeof FaqRoute
   '/privacy': typeof PrivacyRoute
-  '/terms': typeof TermsRoute
-  '/$serviceSlug': typeof ServiceSlugRoute
+  '/request-a-quote': typeof RequestAQuoteRoute
   '/service-areas': typeof ServiceAreasRoute
-  '/blog/': typeof BlogIndexRoute
+  '/terms': typeof TermsRoute
   '/blog/$postSlug': typeof BlogPostSlugRoute
+  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/$serviceSlug': typeof ServiceSlugRoute
   '/about': typeof AboutRoute
   '/apply': typeof ApplyRoute
   '/book-now': typeof BookNowRoute
   '/faq': typeof FaqRoute
   '/privacy': typeof PrivacyRoute
-  '/terms': typeof TermsRoute
-  '/$serviceSlug': typeof ServiceSlugRoute
+  '/request-a-quote': typeof RequestAQuoteRoute
   '/service-areas': typeof ServiceAreasRoute
-  '/blog/': typeof BlogIndexRoute
+  '/terms': typeof TermsRoute
   '/blog/$postSlug': typeof BlogPostSlugRoute
+  '/blog': typeof BlogIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/$serviceSlug': typeof ServiceSlugRoute
   '/about': typeof AboutRoute
   '/apply': typeof ApplyRoute
   '/book-now': typeof BookNowRoute
   '/faq': typeof FaqRoute
   '/privacy': typeof PrivacyRoute
-  '/terms': typeof TermsRoute
-  '/$serviceSlug': typeof ServiceSlugRoute
+  '/request-a-quote': typeof RequestAQuoteRoute
   '/service-areas': typeof ServiceAreasRoute
-  '/blog/': typeof BlogIndexRoute
+  '/terms': typeof TermsRoute
   '/blog/$postSlug': typeof BlogPostSlugRoute
+  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/about' | '/apply' | '/book-now' | '/faq' | '/privacy' | '/terms' | '/service-areas' | '/$serviceSlug' | '/blog/' | '/blog/$postSlug'
-  fileRoutesByTo: FileRoutesByTo
-  to:
-    '/' | '/about' | '/apply' | '/book-now' | '/faq' | '/privacy' | '/terms' | '/service-areas' | '/$serviceSlug' | '/blog/' | '/blog/$postSlug'
-  id:
-    | '__root__'
     | '/'
+    | '/$serviceSlug'
     | '/about'
     | '/apply'
     | '/book-now'
     | '/faq'
     | '/privacy'
-    | '/terms'
-    | '/$serviceSlug'
+    | '/request-a-quote'
     | '/service-areas'
-    | '/blog/'
+    | '/terms'
     | '/blog/$postSlug'
+    | '/blog/'
+  fileRoutesByTo: FileRoutesByTo
+  to:
+    | '/'
+    | '/$serviceSlug'
+    | '/about'
+    | '/apply'
+    | '/book-now'
+    | '/faq'
+    | '/privacy'
+    | '/request-a-quote'
+    | '/service-areas'
+    | '/terms'
+    | '/blog/$postSlug'
+    | '/blog'
+  id:
+    | '__root__'
+    | '/'
+    | '/$serviceSlug'
+    | '/about'
+    | '/apply'
+    | '/book-now'
+    | '/faq'
+    | '/privacy'
+    | '/request-a-quote'
+    | '/service-areas'
+    | '/terms'
+    | '/blog/$postSlug'
+    | '/blog/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ServiceSlugRoute: typeof ServiceSlugRoute
   AboutRoute: typeof AboutRoute
   ApplyRoute: typeof ApplyRoute
   BookNowRoute: typeof BookNowRoute
   FaqRoute: typeof FaqRoute
   PrivacyRoute: typeof PrivacyRoute
-  TermsRoute: typeof TermsRoute
-  ServiceSlugRoute: typeof ServiceSlugRoute
+  RequestAQuoteRoute: typeof RequestAQuoteRoute
   ServiceAreasRoute: typeof ServiceAreasRoute
-  BlogIndexRoute: typeof BlogIndexRoute
+  TermsRoute: typeof TermsRoute
   BlogPostSlugRoute: typeof BlogPostSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/faq': {
-      id: '/faq'
-      path: '/faq'
-      fullPath: '/faq'
-      preLoaderRoute: typeof FaqRouteImport
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas': {
+      id: '/service-areas'
+      path: '/service-areas'
+      fullPath: '/service-areas'
+      preLoaderRoute: typeof ServiceAreasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/request-a-quote': {
+      id: '/request-a-quote'
+      path: '/request-a-quote'
+      fullPath: '/request-a-quote'
+      preLoaderRoute: typeof RequestAQuoteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -170,11 +216,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/book-now': {
@@ -198,13 +244,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/$serviceSlug': {
       id: '/$serviceSlug'
       path: '/$serviceSlug'
@@ -212,11 +251,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiceSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/service-areas': {
-      id: '/service-areas'
-      path: '/service-areas'
-      fullPath: '/service-areas'
-      preLoaderRoute: typeof ServiceAreasRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -238,16 +277,17 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ServiceSlugRoute: ServiceSlugRoute,
   AboutRoute: AboutRoute,
   ApplyRoute: ApplyRoute,
   BookNowRoute: BookNowRoute,
   FaqRoute: FaqRoute,
   PrivacyRoute: PrivacyRoute,
-  TermsRoute: TermsRoute,
-  ServiceSlugRoute: ServiceSlugRoute,
+  RequestAQuoteRoute: RequestAQuoteRoute,
   ServiceAreasRoute: ServiceAreasRoute,
-  BlogIndexRoute: BlogIndexRoute,
+  TermsRoute: TermsRoute,
   BlogPostSlugRoute: BlogPostSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
