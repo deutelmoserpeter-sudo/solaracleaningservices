@@ -223,7 +223,6 @@ img { display: block; max-width: 100%; }
 .stars.coral { justify-content: flex-start; color: var(--coral); }
 .reviewer { margin: 0; font-weight: 800; }
 .reviewer span { margin-left: 8px; color: var(--palm-dark); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
-.review-title { margin: 16px 0 -12px; font-family: var(--display); font-size: 18px; font-weight: 800; }
 .google-reviews-link { align-self: flex-start; margin-top: 28px; }
 .google-attribution { margin-top: 14px; font-size: 11px; font-weight: 700; letter-spacing: .06em; }
 .review-stat .google-rating { font-size: clamp(28px, 3vw, 40px); }
@@ -471,6 +470,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
 .standard-fit-band li { display: flex; align-items: flex-start; gap: 9px; font-size: 12px; font-weight: 650; line-height: 1.5; }
 .standard-fit-band li svg { flex: 0 0 auto; margin-top: 1px; color: var(--sun); }
 .standard-fit-band .button { grid-column: 2; justify-self: start; background: var(--sun); color: var(--ink); }
+.service-quote-actions { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 26px; }
 
 .service-quote-layout { align-items: stretch; }
 .service-quote-layout .service-story { display: flex; flex-direction: column; }
@@ -548,6 +548,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
 .booking-page-note strong, .booking-page-note span { display: block; }
 .booking-page-note strong { margin-bottom: 5px; font-family: var(--display); font-size: 18px; text-transform: uppercase; }
 .booking-page-note span { font-size: 12px; line-height: 1.5; }
+.quote-inline-link { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 .booking-embed { width: 100%; overflow: hidden; background: #fff; }
 .booking-embed iframe { width: 100%; height: 1000px; display: block; border: 0; background: #fff; }
 
@@ -705,7 +706,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .standard-room-grid article { grid-template-columns: 220px 1fr; gap: 30px; }
   .standard-room-grid ul { grid-template-columns: 1fr 1fr; }
   .standard-fit-band { grid-template-columns: 1fr; }
-  .standard-fit-band .button { grid-column: auto; }
+  .standard-fit-band .button, .service-quote-actions { grid-column: auto; }
   .service-faq, .service-area-content { grid-template-columns: 1fr; }
   .service-faq-heading { position: static; }
   .service-quote-layout .service-quote-notice { margin-top: 30px; }

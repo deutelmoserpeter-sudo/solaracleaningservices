@@ -61,15 +61,14 @@ const googleReviews = [
     text: 'Really happy with the cleaning. The showers came out so good, especially the glass and all the buildup around the corners. Honestly the whole place looked and felt so much cleaner when they were done. They did a great job and I’m definitely using Solara again.',
   },
   {
-    authorName: 'Elijah Burroughs',
+    authorName: 'Nate Carney',
     rating: 5,
-    title: 'Great price',
-    text: 'By far the best clean for price. My hardwood floors look better than how they looked when I bought the house! I’ve been through dozens of cleaners and none compared. They did exactly what they said they were going to do, and didn’t try to sell me anything I didn’t need. Simple, fast, honest, and fair. Beautiful finish!',
+    text: 'Jennifer was amazing. She was very thorough and did everything we asked for above expectations. Would highly recommend.',
   },
   {
-    authorName: 'Tre Rahilly',
+    authorName: 'Matt Brumfield',
     rating: 5,
-    text: 'My wife has these guys come by the house every 1-2 weeks and man they are great. I don’t have to spend everyday after work picking up after the kids anymore. These guys do it for me!! I will say I was hesitant at first but their price was so good it became a no brainer.',
+    text: 'Really happy with the cleaning! They did a great job, especially with the little things that are easy to overlook. The house looked amazing when they were done, and it was such a relief not having to worry about cleaning myself. Super easy to work with and would definitely recommend them!',
   },
   {
     authorName: 'Kathleen Maggio',
@@ -80,7 +79,6 @@ const googleReviews = [
   authorName: string
   rating: number
   text: string
-  title?: string
 }>
 
 const googleReviewsUrl = 'https://share.google/jxgiHxf2ucUH0PbER'
@@ -218,7 +216,6 @@ function HomePage() {
               <div className="stars coral" aria-label={`${googleReviews[activeReview].rating} out of 5 stars`}>
                 {[1, 2, 3, 4, 5].map((star) => <Star key={star} size={17} fill="currentColor" />)}
               </div>
-              {googleReviews[activeReview].title && <p className="review-title">{googleReviews[activeReview].title}</p>}
               <blockquote>“{googleReviews[activeReview].text}”</blockquote>
               <p className="reviewer">— {googleReviews[activeReview].authorName} <span>Google review</span></p>
             </div>
@@ -239,7 +236,7 @@ function HomePage() {
           <div className="review-side">
             <p className="eyebrow">Google reviews</p>
             <h2>Loved by busy<br /><em>local households.</em></h2>
-            <div className="review-stat"><strong className="google-rating">5.0 ★ (21 Google reviews)</strong></div>
+            <div className="review-stat"><strong className="google-rating">5.0 ★ (24 Google reviews)</strong></div>
             <div className="review-stat"><strong>100%</strong><span>Insured &amp; Vetted</span></div>
             <a className="button button-dark google-reviews-link" href={googleReviewsUrl} target="_blank" rel="noreferrer">READ ALL REVIEWS ON GOOGLE <ArrowRight size={17} /></a>
             <small className="google-attribution">Reviews provided by Google Maps</small>

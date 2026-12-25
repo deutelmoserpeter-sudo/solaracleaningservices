@@ -12,6 +12,7 @@ Daylily is a single-page marketing website for a residential cleaning company. I
 - `public/images/` contains local photography used by the page.
 - `public/__forms.html` is the hidden static form Netlify requires to register the React-rendered quote form at build time.
 - `src/router.tsx` initializes TanStack Router.
+- `src/routes/request-a-quote.tsx` is the personal quote form (`quote-request`). `netlify/functions/submission-created.mts` emails each request to the business; update its field list when form fields change.
 
 ## Coding Conventions
 
