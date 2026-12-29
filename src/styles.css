@@ -565,12 +565,22 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
 }
 
 /* Recurring discounts */
-.recurring-discounts { max-width: 670px; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; list-style: none; }
-.recurring-discounts a { height: 100%; padding: 18px 10px 16px; display: grid; justify-items: center; gap: 6px; border: 2px solid var(--ink); background: var(--sun); box-shadow: 6px 6px 0 var(--ink); text-align: center; transition: transform .2s ease; }
-.recurring-discounts a:hover { transform: translateY(-3px); }
-.recurring-discounts span { font-size: 15px; font-weight: 700; }
-.recurring-discounts strong { font-family: var(--display); font-size: clamp(32px, 3vw, 44px); line-height: 1.05; text-transform: uppercase; white-space: nowrap; }
-.recurring-discounts small { font-size: 13px; font-weight: 600; }
+.recurring-discounts { max-width: 670px; margin: 0 0 42px; padding: 16px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; list-style: none; }
+.recurring-discounts a { --tone: var(--sun); position: relative; height: 100%; display: grid; grid-template-rows: auto 1fr auto; border: 2px solid var(--ink); background: var(--white); box-shadow: 7px 7px 0 var(--ink); text-align: center; transition: transform .2s ease, box-shadow .2s ease; }
+.recurring-discounts li:nth-child(2) a { --tone: var(--sea); }
+.recurring-discounts li:nth-child(3) a { --tone: var(--pink); }
+.recurring-discounts a:hover { box-shadow: 10px 11px 0 var(--ink); transform: translate(-2px, -4px); }
+.discount-name { padding: 13px 6px 9px; border-bottom: 2px solid var(--ink); background: var(--tone); font-family: var(--script); font-size: 30px; line-height: 1; }
+.recurring-discounts strong { padding: 20px 6px 14px; display: flex; align-items: center; justify-content: center; gap: 5px; font-family: var(--display); font-size: clamp(62px, 5.4vw, 80px); font-weight: 700; line-height: .9; letter-spacing: -.04em; }
+.recurring-discounts strong span { display: grid; justify-items: start; gap: 4px; font-size: .42em; line-height: .95; letter-spacing: 0; }
+.recurring-discounts strong em { font-size: .72em; font-style: normal; text-transform: uppercase; }
+.discount-book { margin: 0 14px; padding: 11px 0 13px; display: flex; align-items: center; justify-content: center; gap: 6px; border-top: 2px dashed var(--line); font-size: 14px; font-weight: 700; }
+.discount-book svg { transition: transform .2s ease; }
+.recurring-discounts a:hover .discount-book svg { transform: translateX(4px); }
+.discount-tag { position: absolute; top: -15px; left: -9px; padding: 5px 9px; border: 2px solid var(--ink); background: var(--palm-dark); color: var(--white); font-size: 11px; font-weight: 700; line-height: 1.2; white-space: nowrap; transform: rotate(-4deg); }
+@media (min-width: 981px) and (max-width: 1150px) {
+  .recurring-discounts { padding-right: 26px; gap: 14px; }
+}
 
 /* Locations */
 .location-page .faq-page-hero > div > p { max-width: 720px; margin: 34px 0 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.6; }
@@ -838,9 +848,12 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .mobile-home-rays { top: 24%; left: 78%; width: min(175vw, 680px); opacity: .15; }
   .hero h1 { max-width: none; margin-right: -14px; font-size: clamp(44px, 14vw, 58px); line-height: .96; }
   .hero-intro { width: 100%; max-width: 38rem; margin: 22px 0 0; font-size: 16px; line-height: 1.65; overflow-wrap: break-word; }
-  .recurring-discounts { gap: 10px; }
-  .recurring-discounts a { padding: 14px 4px 12px; box-shadow: 4px 4px 0 var(--ink); }
-  .recurring-discounts strong { font-size: clamp(22px, 6.8vw, 34px); }
+  .recurring-discounts { gap: 11px; }
+  .recurring-discounts a { box-shadow: 4px 4px 0 var(--ink); }
+  .discount-name { font-size: clamp(21px, 6.6vw, 30px); }
+  .recurring-discounts strong { padding: 16px 2px 12px; gap: 3px; font-size: clamp(42px, 13.5vw, 72px); }
+  .discount-book { margin: 0 9px; }
+  .discount-tag { left: -6px; padding: 4px 6px; font-size: 10px; }
   .hero-actions { flex-direction: column; align-items: stretch; gap: 15px; }
   .hero-actions .text-link { align-self: flex-start; }
   .trust-row { grid-template-columns: 1fr 1fr; }

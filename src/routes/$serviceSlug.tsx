@@ -104,7 +104,10 @@ function ServicePage() {
                 {recurringDiscounts.map((discount) => (
                   <li key={discount.name}>
                     <a href={`/book-now?frequency_id=${discount.frequencyId}`}>
-                      <span>{discount.name}</span> <strong>{discount.percent}% off</strong> <small>recurring service</small>
+                      <span className="discount-name">{discount.name}</span>{' '}
+                      <strong>{discount.percent}<span>% <em>off</em></span></strong>{' '}
+                      <span className="discount-book">Book <ArrowRight size={16} aria-hidden="true" /></span>
+                      {discount.name === 'Weekly' && <span className="discount-tag">Biggest savings</span>}
                     </a>
                   </li>
                 ))}
