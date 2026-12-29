@@ -1,0 +1,506 @@
+export type CityLocation = {
+  slug: string
+  name: string
+  h1?: string
+  seoTitle?: string
+  metaDescription: string
+  summary: string
+  intro: string
+  zips: string[]
+  overviewTitle: string
+  overview: string[]
+  priorities: { heading: string; text: string }[]
+  services: { slug: string; text: string }[]
+  faqs: { question: string; answer: string }[]
+  nearby: string[]
+  relatedPosts: string[]
+  officialSite?: { href: string; label: string }
+}
+
+export const locations: CityLocation[] = [
+  {
+    slug: 'st-petersburg',
+    name: 'St. Petersburg',
+    h1: 'St. Petersburg House Cleaning by Neighborhood',
+    seoTitle: 'St. Petersburg House Cleaning by Neighborhood | Solara',
+    metaDescription: 'House cleaning for St. Petersburg neighborhoods, from downtown condos to Kenwood bungalows and Shore Acres homes. Compare services and plan your visit.',
+    summary: 'Downtown condos, Kenwood and Old Northeast bungalows, and family homes from Shore Acres to the west side.',
+    intro: 'A high-rise condo downtown and a 1920s bungalow in Kenwood need different cleaning plans. Here is what to consider in your part of St. Petersburg.',
+    zips: ['33701', '33702', '33703', '33704', '33705', '33707', '33710', '33711', '33712', '33713', '33714', '33716'],
+    overviewTitle: 'Cleaning plans for every part of the city',
+    overview: [
+      'St. Petersburg homes vary from block to block, and so does the care they need. Older houses often have original wood floors, detailed trim, and window ledges that collect dust. Newer condos tend to have more glass, stone counters, and stainless steel.',
+      'Tell us the age of your home, the floor types, and any delicate finishes when you book. That helps us bring suitable products and spend time where your home needs it.',
+    ],
+    priorities: [
+      { heading: 'Downtown and the waterfront', text: 'Share front-desk, elevator, and guest parking instructions before the visit. In condos with large windows, interior glass and hard floors tend to show smudges first. Interior glass is part of deep cleaning and can be added to a standard clean.' },
+      { heading: 'Kenwood and Old Northeast', text: 'Wood floors, built-ins, and layered trim are common in older homes. Point out unsealed wood, loose tile, or fragile hardware so we can clean gently. A deep clean covers baseboards, doors, and trim.' },
+      { heading: 'Shore Acres and Snell Isle', text: 'Homes near the water deal with humidity and salt in the air. Bathrooms, window sills, and entry floors benefit from steady upkeep. We do not provide flood cleanup or mold remediation, which need a specialist.' },
+      { heading: 'West and north St. Petersburg', text: 'In homes with children or pets, kitchens, family rooms, and shared bathrooms do most of the work. Biweekly visits are a practical starting point, and you can move to weekly if the floors never quite keep up.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'Regular care for maintained homes and condos, including kitchens, bathrooms, dusting, and floors.' },
+      { slug: 'deep-cleaning', text: 'Detail work for older trim, vents, interior glass, and bathrooms with visible buildup.' },
+      { slug: 'office-cleaning', text: 'One-time or recurring cleaning for small offices, studios, and client-facing spaces.' },
+    ],
+    faqs: [
+      { question: 'Do you clean condos in downtown St. Petersburg?', answer: 'Yes. Please send the building’s vendor rules, front-desk steps, elevator details, and parking options before your visit. If the building asks for a certificate of insurance, contact us ahead of time.' },
+      { question: 'Can you clean an older home with original wood floors?', answer: 'Yes. Tell us how the floors are finished and which products your flooring company recommends. Wood should be cleaned with very little moisture, and cleaning cannot repair a worn finish.' },
+      { question: 'Which St. Petersburg ZIP codes do you serve?', answer: 'We serve homes across the city. Enter your ZIP code on the booking form to confirm availability for your address and preferred date.' },
+    ],
+    nearby: ['gulfport', 'south-pasadena', 'kenneth-city', 'pinellas-park', 'tierra-verde'],
+    relatedPosts: ['house-cleaning-cost-st-petersburg-fl', 'hiring-house-cleaning-company-st-petersburg'],
+    officialSite: { href: 'https://www.stpete.org/', label: 'City of St. Petersburg' },
+  },
+  {
+    slug: 'st-pete-beach',
+    name: 'St. Pete Beach',
+    metaDescription: 'House cleaning in St. Pete Beach, FL for homes, condos, and vacation rentals. Get help with sand, humidity, and guest turnovers. Instant quotes online.',
+    summary: 'Full-time homes, seasonal condos, and vacation rentals from Pass-a-Grille to Corey Avenue.',
+    intro: 'Cleaning for beach homes, condos, and vacation rentals from historic Pass-a-Grille to the Corey Avenue district.',
+    zips: ['33706'],
+    overviewTitle: 'Keep the beach outside',
+    overview: [
+      'Living on a barrier island means sand in the entry, damp towels in the bathroom, and salty film on the glass. Regular cleaning keeps those small jobs from spreading through the house.',
+      'St. Pete Beach also has many second homes and short-term stays. A home that has been closed for weeks needs different care from one that turned over this morning, so tell us how the property is used.',
+    ],
+    priorities: [
+      { heading: 'Sand in floors and showers', text: 'Sand should be vacuumed or dry-mopped before any wet cleaning, because dragging it can scratch floors. Rinse feet and gear outdoors, keep a mat on each side of the door, and tell us which bathroom is used after the beach.' },
+      { heading: 'Salt film on glass', text: 'Interior glass near balcony doors can look hazy again soon after cleaning. We clean interior glass during a deep clean. Exterior windows, balconies, and storm shutters are not part of our house cleaning checklists.' },
+      { heading: 'Opening a seasonal home', text: 'Before you arrive for the season, a deep clean can remove settled dust from fans, vents, baseboards, and furniture. Ask someone to check the air conditioning and run the taps first, since we need working water and power.' },
+      { heading: 'Older homes in Pass-a-Grille', text: 'Streets and driveways can be tight in this historic area. Tell us where to park and unload. Mention painted wood, older tile, or loose fixtures that need a lighter touch.' },
+    ],
+    services: [
+      { slug: 'recurring-cleaning', text: 'Weekly or biweekly visits to stay ahead of sand, bathroom moisture, and busy kitchens.' },
+      { slug: 'deep-cleaning', text: 'A full reset before the season, after guests, or when a home has been closed up.' },
+      { slug: 'standard-cleaning', text: 'A one-time refresh for a maintained condo or beach house.' },
+    ],
+    faqs: [
+      { question: 'Do you clean vacation rentals in St. Pete Beach?', answer: 'Yes. Choose Airbnb cleaning when you book, and contact us first with your checkout and check-in times, linen plan, and restocking list so we can confirm the turnover is workable.' },
+      { question: 'Can you clean my condo while I am out of town?', answer: 'Yes. Share secure entry instructions, building rules, and an emergency contact. We confirm access before the appointment and message you when the home is ready.' },
+      { question: 'Do you clean balconies or outdoor furniture?', answer: 'Those areas are not on our standard checklists. Ask before booking if an outdoor space matters to you, so there is no confusion about the scope.' },
+    ],
+    nearby: ['treasure-island', 'south-pasadena', 'tierra-verde', 'gulfport'],
+    relatedPosts: ['what-do-airbnb-guests-notice-about-cleaning-first', 'how-to-clean-hardwood-floors-without-damaging-them'],
+    officialSite: { href: 'https://www.stpetebeach.org/', label: 'City of St. Pete Beach' },
+  },
+  {
+    slug: 'treasure-island',
+    name: 'Treasure Island',
+    metaDescription: 'House cleaning in Treasure Island, FL. Book standard, deep, recurring, or rental cleaning for homes and condos from Sunset Beach to Isle of Capri.',
+    summary: 'Gulf-side condos, Sunset Beach cottages, and canal homes on Isle of Capri and Isle of Palms.',
+    intro: 'Home and condo cleaning from Sunset Beach to John’s Pass, including the canal neighborhoods of Isle of Capri and Isle of Palms.',
+    zips: ['33706'],
+    overviewTitle: 'For canal homes, cottages, and condos',
+    overview: [
+      'Treasure Island packs very different homes into a small area. A Gulf-front condo may need help with glass and tile, while a canal home has boat gear, wet shoes, and several doors bringing dirt inside.',
+      'Think about how people enter and move through your home. If everyone comes in from the dock or beach, that route should be a priority at every visit.',
+    ],
+    priorities: [
+      { heading: 'Dock and back-door traffic', text: 'Fishing gear, wet feet, and pets leave marks between the back door, kitchen, and nearest bathroom. Put gear away before we arrive so those floors can be vacuumed and mopped from edge to edge.' },
+      { heading: 'Tile and grout', text: 'Tile suits island living, but its grout lines hold fine sand and soap residue. Routine mopping handles fresh soil. Stained or crumbling grout may need restoration, which is a separate trade.' },
+      { heading: 'Small beach cottages', text: 'Compact rooms get cluttered fast, and that slows down cleaning. Clear the counters, floors, and bed areas you want us to reach. In a small home, that preparation makes a visible difference.' },
+      { heading: 'After visitors leave', text: 'If family fills the guest rooms for a week, ask for extra attention to bathrooms, under accessible beds, and the refrigerator. Interior appliance cleaning is an add-on, so select it when you book.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'A practical refresh for floors, bathrooms, and the kitchen after a busy week.' },
+      { slug: 'recurring-cleaning', text: 'Scheduled care for full-time residents, with 5% to 15% off depending on frequency.' },
+      { slug: 'move-in-out-cleaning', text: 'Empty-home cleaning for a sale, new lease, or change of owner.' },
+    ],
+    faqs: [
+      { question: 'How often should a Treasure Island home be cleaned?', answer: 'Every two weeks suits many full-time homes. Choose weekly if beach traffic, pets, or guests bring in sand daily. A lightly used condo may only need a monthly visit.' },
+      { question: 'Can you clean between guests at my rental?', answer: 'We offer Airbnb cleaning, subject to timing and availability. Send us the property size, turnover window, laundry needs, and supply list before you commit to back-to-back bookings.' },
+      { question: 'What should I do before a cleaning?', answer: 'Pick up beach gear, secure pets, clear counters, and send parking or gate instructions. There is no need to mop or scrub first.' },
+    ],
+    nearby: ['st-pete-beach', 'madeira-beach', 'south-pasadena', 'st-petersburg'],
+    relatedPosts: ['how-to-clean-bathroom-tile-and-grout', 'how-often-professional-house-cleaning'],
+    officialSite: { href: 'https://www.mytreasureisland.org/', label: 'City of Treasure Island' },
+  },
+  {
+    slug: 'tierra-verde',
+    name: 'Tierra Verde',
+    metaDescription: 'House cleaning in Tierra Verde, FL for waterfront homes, townhomes, and condos. Plan recurring or deep cleaning and get an instant quote from Solara.',
+    summary: 'Waterfront houses, townhomes, and condos along the Pinellas Bayway near Fort De Soto.',
+    intro: 'House cleaning for waterfront homes, townhomes, and condos on the island between St. Petersburg and Fort De Soto Park.',
+    zips: ['33715'],
+    overviewTitle: 'Careful cleaning for island homes',
+    overview: [
+      'Tierra Verde is a residential island reached by the Pinellas Bayway. Many properties sit on the water, and larger layouts can include several bathrooms, stairs, high ceilings, and plenty of glass.',
+      'For a larger home, a list of priorities is more useful than a general request to clean everything. Tell us which rooms you use daily, which are for guests, and which can be skipped.',
+    ],
+    priorities: [
+      { heading: 'Larger floor plans', text: 'Your quote uses bedroom and bathroom counts, so include guest suites and half baths. If parts of the house are rarely used, tell us. They may only need light dusting while the kitchen and main bath get more time.' },
+      { heading: 'High and hard-to-reach areas', text: 'We dust reachable fans, fixtures, and vents during a deep clean. Chandeliers over stairwells and two-story windows may need special equipment. Send photos so we can say what is reachable.' },
+      { heading: 'Specialty surfaces', text: 'Marble, natural stone, and custom wood can be damaged by acidic or abrasive products. Share the care instructions you were given, and let us know about any existing etching or scratches.' },
+      { heading: 'Gates, tolls, and timing', text: 'Send gate codes, HOA rules, and parking details before the appointment. If you use the home only part of the year, book early for the week you plan to return.' },
+    ],
+    services: [
+      { slug: 'recurring-cleaning', text: 'A consistent plan for larger homes, with notes on priority rooms and surfaces.' },
+      { slug: 'deep-cleaning', text: 'Baseboards, trim, fixtures, interior glass, and bathroom buildup throughout the home.' },
+      { slug: 'post-construction-cleaning', text: 'Fine-dust removal after a kitchen, bath, or whole-home renovation.' },
+    ],
+    faqs: [
+      { question: 'Do you serve gated communities in Tierra Verde?', answer: 'Yes. Add our visit to the guest list if one is used, and send the gate code, arrival instructions, and any vendor hours when you book.' },
+      { question: 'Can I have only part of my house cleaned?', answer: 'Tell us which rooms to include before the visit. We will confirm the scope and price so everyone knows what is covered.' },
+      { question: 'Do you clean boats or docks?', answer: 'No. Our services cover the inside of homes and workplaces. Boats, docks, pressure washing, and exterior windows should be booked with a specialist.' },
+    ],
+    nearby: ['st-pete-beach', 'st-petersburg', 'gulfport'],
+    relatedPosts: ['how-to-remove-hard-water-spots-from-shower-glass', 'prepare-home-professional-cleaning'],
+    officialSite: { href: 'https://pinellas.gov/', label: 'Pinellas County' },
+  },
+  {
+    slug: 'madeira-beach',
+    name: 'Madeira Beach',
+    metaDescription: 'House cleaning in Madeira Beach, FL for condos, homes, and vacation rentals near John’s Pass. See local cleaning tips and get an instant quote.',
+    summary: 'Condos, year-round homes, and vacation rentals between the Gulf, Boca Ciega Bay, and John’s Pass.',
+    intro: 'Cleaning for condos, year-round homes, and vacation rentals between the Gulf and Boca Ciega Bay, including the John’s Pass area.',
+    zips: ['33708'],
+    overviewTitle: 'Ready for residents and guests',
+    overview: [
+      'Madeira Beach stays busy with visitors, and many buildings mix full-time residents with rentals. That makes timing and access as important as the cleaning itself.',
+      'Residents usually want dependable upkeep. Hosts need a fixed checklist and a firm deadline. Tell us which describes you so we can suggest the right service.',
+    ],
+    priorities: [
+      { heading: 'Turnover timing', text: 'List the checkout time, check-in time, number of beds, and who handles laundry. Washing linens on site can take longer than the cleaning, so keep a spare set ready whenever you can.' },
+      { heading: 'Kitchens that change hands', text: 'Guests notice crumbs in drawers, sticky handles, and food left in the refrigerator. If you want cabinet or refrigerator interiors cleaned, list them separately so there is time in the booking.' },
+      { heading: 'Musty closed-up rooms', text: 'Damp towels and closed doors can leave a stale smell. Dry linens fully, run the exhaust fans, and keep the air conditioning on between stays. A smell that returns may point to a leak that needs repair.' },
+      { heading: 'Busy-area parking', text: 'Parking near John’s Pass and beach access points can fill up. Reserve a space or send a guest pass so the appointment starts on time, especially on weekends and holidays.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'Kitchen, bathroom, dusting, and floor care for a maintained home or condo.' },
+      { slug: 'deep-cleaning', text: 'A periodic reset for rentals and homes with buildup that quick cleans miss.' },
+      { slug: 'move-in-out-cleaning', text: 'Inside empty cabinets, closets, oven, and refrigerator before a new occupant arrives.' },
+    ],
+    faqs: [
+      { question: 'How often should a vacation rental get a deep clean?', answer: 'It depends on bookings. Many hosts schedule one before the busy season and another after it, with turnover cleaning in between. Heavy use, pets, or guest complaints are signs to book sooner.' },
+      { question: 'Do you handle laundry for Madeira Beach rentals?', answer: 'Do not assume laundry is included. Tell us how many beds and towel sets you have, and we will confirm whether it can be part of your booking.' },
+      { question: 'Can you clean a condo near John’s Pass on a weekend?', answer: 'Check the booking calendar for current openings, or call us if you have a set checkout time. Weekend and holiday dates are best requested early.' },
+    ],
+    nearby: ['treasure-island', 'seminole', 'indian-rocks-beach', 'st-petersburg'],
+    relatedPosts: ['how-to-choose-a-cleaning-service-for-your-airbnb-rental', 'what-do-airbnb-guests-notice-about-cleaning-first'],
+    officialSite: { href: 'https://madeirabeachfl.gov/', label: 'City of Madeira Beach' },
+  },
+  {
+    slug: 'clearwater',
+    name: 'Clearwater',
+    metaDescription: 'House cleaning in Clearwater, FL, from Countryside homes to Clearwater Beach condos. Compare services, plan your visit, and get an instant quote.',
+    summary: 'Countryside family homes, downtown apartments, and condos on Clearwater Beach and Island Estates.',
+    intro: 'Cleaning for family homes in Countryside, apartments near downtown, and condos on Clearwater Beach and Island Estates.',
+    zips: ['33755', '33756', '33759', '33761', '33763', '33764', '33765', '33767'],
+    overviewTitle: 'One city, two kinds of cleaning',
+    overview: [
+      'Clearwater runs from Tampa Bay to the Gulf, so a home inland and a condo on the beach can have opposite needs. Inland, pets, pollen, and family traffic drive the schedule. On the beach, it is sand, salt, and visitors.',
+      'Clearwater covers a lot of ground, so please enter your ZIP code to confirm availability. It also helps to mention causeway or beach traffic if your appointment has a fixed end time.',
+    ],
+    priorities: [
+      { heading: 'Countryside and inland homes', text: 'Family rooms, carpet, and shared bathrooms usually need the most attention. If anyone is sensitive to dust or fragrance, tell us before the visit. We can discuss products, although cleaning is not an allergy treatment.' },
+      { heading: 'Clearwater Beach and Island Estates', text: 'High-rise buildings may limit vendor hours or require elevator booking. Send those rules early. Ask us to focus on entry floors, showers, and interior balcony glass.' },
+      { heading: 'Apartments and rentals', text: 'If you are moving, compare your lease checklist with our move-out checklist before booking. Take photos after the clean and keep the receipt for your records.' },
+      { heading: 'Clearwater offices', text: 'For a small workplace, send the square footage, restroom count, and preferred hours. Office cleaning is priced individually, so request a quote instead of using the home booking form.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'Room-by-room care for apartments, condos, and houses in good condition.' },
+      { slug: 'move-in-out-cleaning', text: 'A detailed empty-home clean for renters, sellers, buyers, and property managers.' },
+      { slug: 'office-cleaning', text: 'Restrooms, breakrooms, floors, and shared areas in small workplaces.' },
+    ],
+    faqs: [
+      { question: 'Do you clean homes in all parts of Clearwater?', answer: 'We take bookings in Clearwater, subject to address and schedule. Enter your ZIP code on the booking form or call us to confirm before you plan around a date.' },
+      { question: 'Do you clean condos on Clearwater Beach?', answer: 'Yes, when the building’s vendor rules and our schedule allow it. Send parking, elevator, and front-desk details before the visit.' },
+      { question: 'Should a pet owner book weekly or biweekly?', answer: 'Biweekly works for many one-pet homes. With several pets or a lot of carpet, weekly vacuuming and dusting keep hair from building up. You can also spot-vacuum between visits.' },
+    ],
+    nearby: ['belleair', 'largo', 'belleair-bluffs', 'indian-rocks-beach'],
+    relatedPosts: ['cleaning-tips-for-a-home-with-allergies', 'who-pays-for-move-out-cleaning-tenant-or-landlord'],
+    officialSite: { href: 'https://www.myclearwater.com/', label: 'City of Clearwater' },
+  },
+  {
+    slug: 'largo',
+    name: 'Largo',
+    metaDescription: 'House cleaning in Largo, FL for houses, condos, apartments, and manufactured homes. Book one-time or recurring service with an instant online quote.',
+    summary: 'Single-family homes, condos, apartments, and manufactured homes in central Pinellas.',
+    intro: 'One-time and recurring cleaning for houses, condos, apartments, and manufactured homes in the center of Pinellas County.',
+    zips: ['33770', '33771', '33773', '33774', '33778'],
+    overviewTitle: 'Practical help for everyday homes',
+    overview: [
+      'Largo is one of the largest cities in Pinellas County, with established neighborhoods, 55-and-over communities, and apartments close to work and shopping. The right cleaning plan depends on the home and how much of the work you want to hand off.',
+      'Start with the jobs you put off most. If that is the bathrooms and floors, a standard clean may be plenty. If you keep noticing grime on trim, vents, and cabinet fronts, begin with a deep clean.',
+    ],
+    priorities: [
+      { heading: 'Homes with pets', text: 'Pet hair gathers along baseboards, under furniture, and on fabric. Move food bowls and toys, and let us know where pets will stay. Carpet stain extraction is separate from routine vacuuming.' },
+      { heading: 'Manufactured homes', text: 'Tell us about vinyl floors, wall panels, and lightweight fixtures. These are easy to maintain with gentle products, but abrasive pads and too much water can cause damage.' },
+      { heading: 'Help for older adults', text: 'A regular schedule can take on bending, scrubbing, and mopping. Family members can arrange service, provided the resident knows who is coming and agrees on access and priorities.' },
+      { heading: 'Rental turnovers', text: 'Landlords and property managers should finish repairs and remove belongings first. Our move cleaning includes empty cabinets and major appliance interiors, but not hauling, painting, or carpet shampooing.' },
+    ],
+    services: [
+      { slug: 'recurring-cleaning', text: 'Weekly, biweekly, or monthly help with the chores that keep coming back.' },
+      { slug: 'standard-cleaning', text: 'A single visit for kitchens, bathrooms, bedrooms, living areas, and floors.' },
+      { slug: 'move-in-out-cleaning', text: 'Detailed cleaning between tenants or before you unpack.' },
+    ],
+    faqs: [
+      { question: 'What does house cleaning cost in Largo?', answer: 'The price depends on bedrooms, bathrooms, service type, frequency, and add-ons, not on a separate Largo rate card. The online form shows a quote for your details before you book.' },
+      { question: 'Can I book cleaning for a parent in Largo?', answer: 'Yes. Give us the resident’s name, access details, and priorities, plus the best contact for questions. Please make sure they are comfortable with the visit.' },
+      { question: 'Do you bring a vacuum and supplies?', answer: 'Yes. We bring the tools and products for the service you book. If you want us to use a certain product, leave it out with instructions.' },
+    ],
+    nearby: ['belleair-bluffs', 'seminole', 'clearwater', 'pinellas-park', 'belleair'],
+    relatedPosts: ['standard-cleaning-vs-deep-cleaning', 'how-to-remove-pet-stains-and-odors-from-carpet'],
+    officialSite: { href: 'https://www.largo.com/', label: 'City of Largo' },
+  },
+  {
+    slug: 'pinellas-park',
+    name: 'Pinellas Park',
+    metaDescription: 'House cleaning in Pinellas Park, FL for busy households, renters, and property owners. Book standard, deep, or move-out cleaning with an instant quote.',
+    summary: 'Family homes, rentals, and small workplaces between St. Petersburg and Largo.',
+    intro: 'House, move, and small-office cleaning for the neighborhoods and businesses between St. Petersburg and Largo.',
+    zips: ['33781', '33782'],
+    overviewTitle: 'Cleaning that fits a full week',
+    overview: [
+      'Pinellas Park sits in the middle of the county, with single-family neighborhoods, manufactured home communities, and plenty of local businesses. For working households, the hard part of cleaning is often finding the time.',
+      'Choose a day that helps your week. A Thursday or Friday visit gives you a clean home for the weekend, while an early-week visit clears up after it.',
+    ],
+    priorities: [
+      { heading: 'Busy family kitchens', text: 'Load the dishwasher and clear the counters so we can reach the surfaces, backsplash, and sink. Our standard clean includes the stovetop and microwave interior. The oven and refrigerator interiors are add-ons.' },
+      { heading: 'Work shoes and garage dust', text: 'If you come in through the garage, soil and grit follow. Use a washable mat, leave work shoes at the door, and mark that entry as a priority so its corners and baseboards are not missed.' },
+      { heading: 'Moving in or out', text: 'Book after the last load leaves and before the walkthrough. Keep the power and water on, empty the refrigerator, and confirm who has the keys.' },
+      { heading: 'Remodeled rooms', text: 'New flooring and drywall leave fine dust well beyond the work area. Wait until the contractor has finished sanding and hauled away debris, then request a post-construction quote.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'Weekly essentials handled in one visit, from bathrooms to mopped floors.' },
+      { slug: 'deep-cleaning', text: 'A first visit for homes that have fallen behind on trim, vents, and buildup.' },
+      { slug: 'post-construction-cleaning', text: 'Final dust and residue removal after contractors finish.' },
+    ],
+    faqs: [
+      { question: 'Can you clean while I am at work?', answer: 'Yes. You can share a door code, lockbox, or other secure entry plan. We confirm the details in advance and message you when we finish.' },
+      { question: 'Is a deep clean required for the first visit?', answer: 'Not always. A well-kept home may be ready for a standard clean. If there is visible buildup in several rooms, a deep clean allows enough time to deal with it.' },
+      { question: 'Do you clean small offices in Pinellas Park?', answer: 'Yes. Request a quote with the size of the space, restroom count, floor types, and preferred schedule. Pricing is based on those details.' },
+    ],
+    nearby: ['kenneth-city', 'largo', 'seminole', 'st-petersburg'],
+    relatedPosts: ['how-to-deep-clean-your-kitchen-step-by-step', 'why-baseboards-turn-black-near-air-vents-and-doorways'],
+    officialSite: { href: 'https://www.pinellaspark.gov/', label: 'City of Pinellas Park' },
+  },
+  {
+    slug: 'seminole',
+    name: 'Seminole',
+    metaDescription: 'House cleaning in Seminole, FL for family homes, condos, and townhomes. Choose weekly, biweekly, monthly, or one-time service and get a quote online.',
+    summary: 'Family homes, townhomes, and condos around Lake Seminole and Seminole City Center.',
+    intro: 'Recurring and one-time cleaning for homes, townhomes, and condos near Lake Seminole, Seminole City Center, and the route to the beaches.',
+    zips: ['33772', '33776', '33777'],
+    overviewTitle: 'A schedule your household can keep',
+    overview: [
+      'Seminole is largely residential, with established houses, condo communities, and easy access to the parks and beaches. Homes here often balance everyday family use with a steady flow of visitors.',
+      'A recurring plan works best when everyone knows who does what. We can handle the full bathrooms, dusting, and floors, while your household keeps up with dishes, laundry, and quick spills.',
+    ],
+    priorities: [
+      { heading: 'Children’s bathrooms', text: 'Toothpaste, soap film, and wet floors build up fast. Clear toys and bottles from the tub before the visit so we can clean the full surface. Mention any reglazed tub, since it needs gentle care.' },
+      { heading: 'Screened porches and lanais', text: 'Leaves, pollen, and moisture come in through the back door. We can focus on the interior threshold and nearby floors. Cleaning the porch or pool area itself is outside our usual scope.' },
+      { heading: 'Guest-room reset', text: 'Before family visits, ask us to dust, vacuum, and clean the guest bath. If you want sheets changed, leave a clean set on the bed and confirm the task when you book.' },
+      { heading: 'Choosing a starting frequency', text: 'Try biweekly for three visits. If floors and bathrooms still look good on day 14, the timing fits. If you are cleaning again by day 7, weekly service is likely better.' },
+    ],
+    services: [
+      { slug: 'recurring-cleaning', text: 'Save 15% weekly, 10% biweekly, or 5% monthly while keeping a consistent routine.' },
+      { slug: 'deep-cleaning', text: 'A strong first visit before starting a regular schedule.' },
+      { slug: 'standard-cleaning', text: 'A one-time clean before guests or after a hectic month.' },
+    ],
+    faqs: [
+      { question: 'Will the same cleaner come to my Seminole home?', answer: 'We aim for the same cleaner and keep notes on your preferences. Someone else on the team may step in because of illness, vacation, or scheduling.' },
+      { question: 'Can I skip or move a recurring visit?', answer: 'Contact us as early as you can. Cancellations before 12:00 PM the day before are free, and later cancellations carry a 50% fee.' },
+      { question: 'Do you serve unincorporated Seminole?', answer: 'Many homes with a Seminole address are outside the city limits. That does not matter for booking. Enter your ZIP code to check availability.' },
+    ],
+    nearby: ['largo', 'madeira-beach', 'pinellas-park', 'indian-rocks-beach'],
+    relatedPosts: ['how-often-professional-house-cleaning', 'prepare-home-professional-cleaning'],
+    officialSite: { href: 'https://www.myseminole.com/', label: 'City of Seminole' },
+  },
+  {
+    slug: 'gulfport',
+    name: 'Gulfport',
+    metaDescription: 'House cleaning in Gulfport, FL for cottages, bungalows, and condos. Get careful help with older finishes, wood floors, and routine upkeep.',
+    summary: 'Cottages, bungalows, and bayside condos near Beach Boulevard and Boca Ciega Bay.',
+    intro: 'Careful cleaning for the cottages, bungalows, and condos around Beach Boulevard and the Boca Ciega Bay waterfront.',
+    zips: ['33707', '33711'],
+    overviewTitle: 'Respect for homes with character',
+    overview: [
+      'Gulfport is known for its small-town feel, arts scene, and colorful older homes. Many have details worth protecting, such as painted trim, wood floors, vintage tile, and collections that took years to build.',
+      'Older surfaces do better with mild products and patient work. Before the first visit, walk through your home and note anything fragile, loose, recently painted, or off-limits.',
+    ],
+    priorities: [
+      { heading: 'Art, books, and collections', text: 'Open shelves hold dust, but fragile pieces should not be moved without a plan. Tell us which shelves to clean around, and store small valuables before the visit.' },
+      { heading: 'Vintage tile and tubs', text: 'Harsh cleaners can dull older glaze and damage worn grout. We work with suitable products, but permanent stains and chips will remain. Let us know if a tub has been refinished.' },
+      { heading: 'Homes without much storage', text: 'Baskets are your friend. Gather mail, chargers, and loose items from tables and counters so cleaning time is spent on surfaces instead of sorting.' },
+      { heading: 'Open windows and porch living', text: 'Fresh air brings in pollen and dust, especially on sills and ceiling fan blades. Sills are part of a standard clean. Fan blades are included in deep cleaning or available as an add-on.' },
+    ],
+    services: [
+      { slug: 'deep-cleaning', text: 'Patient detail work on trim, doors, fans, and bathroom fixtures.' },
+      { slug: 'standard-cleaning', text: 'Routine care for smaller homes and condos that are already in good shape.' },
+      { slug: 'recurring-cleaning', text: 'Regular visits that remember your off-limits items and preferred products.' },
+    ],
+    faqs: [
+      { question: 'Can you use products I provide?', answer: 'Yes, when they are suitable for the surface and safe to use. Leave them in one place with clear instructions, and do not decant products into unlabeled bottles.' },
+      { question: 'Do you clean small cottages?', answer: 'Yes. The booking form includes studio and one-bedroom options. Choose the closest match and tell us about lofts, enclosed porches, or a detached guest space.' },
+      { question: 'Are you pet friendly?', answer: 'Yes. Tell us about pets and escape risks before the visit. A quiet closed room helps animals that are nervous around vacuums or visitors.' },
+    ],
+    nearby: ['south-pasadena', 'st-petersburg', 'st-pete-beach', 'tierra-verde'],
+    relatedPosts: ['how-to-clean-hardwood-floors-without-damaging-them', 'how-to-clean-bathroom-tile-and-grout'],
+    officialSite: { href: 'https://mygulfport.us/', label: 'City of Gulfport' },
+  },
+  {
+    slug: 'kenneth-city',
+    name: 'Kenneth City',
+    metaDescription: 'House cleaning in Kenneth City, FL. Get straightforward help with kitchens, bathrooms, and floors, plus deep and move-out cleaning. Instant quotes.',
+    summary: 'Single-family homes in the small town between St. Petersburg and Pinellas Park.',
+    intro: 'Straightforward house cleaning for the small residential town between St. Petersburg and Pinellas Park.',
+    zips: ['33709'],
+    overviewTitle: 'Simple plans for compact homes',
+    overview: [
+      'Kenneth City covers less than one square mile and was developed beginning in the 1950s. Homes from that period often have practical layouts, smaller bathrooms, and rooms that work hard every day.',
+      'A smaller home still deserves a clear plan. When one bathroom serves everyone, or the kitchen is also the office, those rooms should come first.',
+    ],
+    priorities: [
+      { heading: 'One-bathroom households', text: 'A shared bathroom needs more frequent care than a spare one. Between visits, a quick sink wipe and running the fan after showers will slow down soap film and moisture.' },
+      { heading: 'Compact kitchens', text: 'Grease travels farther in a small kitchen. Cabinet fronts, the range hood exterior, and nearby walls may need more than a weekly wipe. A deep clean gives those surfaces proper time.' },
+      { heading: 'Original floors and updates', text: 'Terrazzo, vinyl, tile, and newer laminate can all appear in the same home. Tell us what is in each room. Terrazzo and other stone-like floors should be kept away from acidic cleaners.' },
+      { heading: 'Preparing to sell or rent', text: 'Finish repairs first, then clean, then take photos. Clean switches, doors, sinks, and floors make rooms look cared for without expensive staging.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'An efficient choice for a compact home that gets regular upkeep.' },
+      { slug: 'deep-cleaning', text: 'Extra time for cabinet fronts, baseboards, vents, and hardworking bathrooms.' },
+      { slug: 'move-in-out-cleaning', text: 'Empty-home preparation before listing, renting, or moving in.' },
+    ],
+    faqs: [
+      { question: 'Is professional cleaning worth it for a small home?', answer: 'It can be if cleaning keeps slipping or takes up your day off. Quotes reflect bedroom and bathroom counts, so you can check the price for your home before deciding.' },
+      { question: 'How is terrazzo cleaned?', answer: 'Remove grit first, then use a lightly damp mop with a cleaner approved for terrazzo. Avoid vinegar and other acids. Polishing or sealing is a job for a flooring specialist.' },
+      { question: 'Which ZIP code should I enter for Kenneth City?', answer: 'Kenneth City homes generally use 33709, often with a St. Petersburg mailing address. Enter the ZIP code from your mail when you book.' },
+    ],
+    nearby: ['pinellas-park', 'st-petersburg', 'seminole'],
+    relatedPosts: ['how-to-remove-sticky-grease-from-kitchen-cabinets', 'standard-cleaning-vs-deep-cleaning'],
+    officialSite: { href: 'https://www.kennethcityfl.org/', label: 'Town of Kenneth City' },
+  },
+  {
+    slug: 'belleair',
+    name: 'Belleair',
+    metaDescription: 'House cleaning in Belleair, FL with attention to fine finishes, guest rooms, and larger homes. Plan recurring or deep cleaning and get a quote.',
+    summary: 'Established homes with fine finishes, guest rooms, and larger floor plans south of Clearwater.',
+    intro: 'Detail-minded cleaning for established homes, larger floor plans, and fine finishes in the town just south of Clearwater.',
+    zips: ['33756'],
+    overviewTitle: 'Attention to finishes and preferences',
+    overview: [
+      'Belleair is a quiet residential town known for golf, mature trees, and views toward Clearwater Harbor. Its homes often combine formal rooms, guest space, and materials that need specific care.',
+      'The best results come from a written list. Note stone, hardwood, brass, antiques, and custom cabinetry, along with the products your installer or manufacturer recommends.',
+    ],
+    priorities: [
+      { heading: 'Natural stone and polished metal', text: 'Stone can etch when it meets vinegar or acidic bathroom cleaner, and some metal finishes scratch easily. Tell us what you have. If you are unsure, we would rather ask than guess.' },
+      { heading: 'Formal and guest rooms', text: 'Rooms that sit unused still gather dust. Alternate them between visits if you want more time for the kitchen and primary bath, and ask for a full pass before guests arrive.' },
+      { heading: 'Tree pollen and leaf debris', text: 'Large oaks and gardens are lovely until they reach the foyer. Mats, regular filter changes, and extra attention to entry floors and window sills help between deeper cleans.' },
+      { heading: 'Privacy and access', text: 'Decide which rooms are closed, where valuables will be secured, and how our team should enter. Share alarm steps directly with us and change temporary codes after a one-time visit.' },
+    ],
+    services: [
+      { slug: 'recurring-cleaning', text: 'Consistent visits with saved notes on rooms, products, and priorities.' },
+      { slug: 'deep-cleaning', text: 'Trim, doors, fixtures, interior glass, and hard-to-reach corners.' },
+      { slug: 'post-construction-cleaning', text: 'A careful final clean once a renovation is complete.' },
+    ],
+    faqs: [
+      { question: 'How do you handle antiques and delicate items?', answer: 'Please identify them before we start. We can clean around fragile pieces, and we ask that irreplaceable items be stored safely. Specialist conservation is not part of house cleaning.' },
+      { question: 'Can you prepare my home for an event?', answer: 'Yes. A standard clean suits a home in good shape, while a deep clean covers more detail. Book at least a few days ahead of your event so there is time to touch up the space.' },
+      { question: 'Are your cleaners insured?', answer: 'Yes. Solara is insured, and our cleaners are vetted and trained. Contact us before the visit if your association or property manager needs documentation.' },
+    ],
+    nearby: ['belleair-bluffs', 'clearwater', 'largo'],
+    relatedPosts: ['how-to-clean-fingerprints-from-stainless-steel-appliances', 'hiring-house-cleaning-company-st-petersburg'],
+    officialSite: { href: 'https://www.townofbelleair.com/', label: 'Town of Belleair' },
+  },
+  {
+    slug: 'belleair-bluffs',
+    name: 'Belleair Bluffs',
+    metaDescription: 'House cleaning in Belleair Bluffs, FL for condos, apartments, and homes near the Intracoastal. See how to plan your visit and get an instant quote.',
+    summary: 'Condos, apartments, and houses near Indian Rocks Road and the Intracoastal Waterway.',
+    intro: 'Cleaning for condos, apartments, and houses in the small city beside the Intracoastal Waterway, between Largo and the beaches.',
+    zips: ['33770'],
+    overviewTitle: 'Easy upkeep for condo living',
+    overview: [
+      'Belleair Bluffs measures well under one square mile, with homes and condos close to the shops along Indian Rocks Road. It is a convenient base for full-time residents and for owners who spend part of the year elsewhere.',
+      'Condo cleaning is usually quick to plan once the building details are settled. The most useful things to send are the unit number, entry process, parking space, and any quiet-hour rules.',
+    ],
+    priorities: [
+      { heading: 'Before you leave for the season', text: 'Empty the refrigerator, take out the trash, and wash and dry towels. A clean before departure removes food residue that could attract pests while the unit is empty.' },
+      { heading: 'Before you return', text: 'Ask for dusting, fresh floors, and clean bathrooms a day or two before arrival. Confirm that power and water are on and that someone can solve an access problem if you are traveling.' },
+      { heading: 'Walk-in showers', text: 'Hard water leaves spots on glass doors and fixtures. A squeegee after each shower is the easiest prevention. Marks that remain after a suitable cleaning may be etched into the glass.' },
+      { heading: 'Low-dust bedrooms', text: 'Clear nightstands and pick up items from beneath the bed so we can reach the floor. Wash bedding regularly and replace the air filter on the schedule for your system.' },
+    ],
+    services: [
+      { slug: 'standard-cleaning', text: 'A tidy fit for occupied condos and apartments that need the essentials.' },
+      { slug: 'recurring-cleaning', text: 'Monthly visits for light use, or biweekly care for full-time living.' },
+      { slug: 'deep-cleaning', text: 'A seasonal reset for fans, vents, trim, glass, and bathrooms.' },
+    ],
+    faqs: [
+      { question: 'Can you clean a condo that has been empty for months?', answer: 'Yes. Deep cleaning is often the better choice because dust settles on fans, vents, and trim. Tell us if you find leaks, pests, or a strong musty smell, since those need attention first.' },
+      { question: 'Is monthly cleaning enough for one person?', answer: 'It can be if you handle dishes, spills, and quick bathroom wipes yourself. If you would like less to do between visits, compare the biweekly price.' },
+      { question: 'What is the difference between Belleair and Belleair Bluffs?', answer: 'They are separate municipalities next to each other. We serve both. Use the ZIP code from your mailing address when you book.' },
+    ],
+    nearby: ['belleair', 'largo', 'indian-rocks-beach', 'clearwater'],
+    relatedPosts: ['how-to-remove-hard-water-spots-from-shower-glass', 'how-to-deep-clean-your-refrigerator-inside-and-out'],
+  },
+  {
+    slug: 'indian-rocks-beach',
+    name: 'Indian Rocks Beach',
+    metaDescription: 'House cleaning in Indian Rocks Beach, FL for beach homes, condos, and vacation rentals. Get local cleaning tips and an instant quote from Solara.',
+    summary: 'Beach houses, condos, and vacation rentals between the Gulf and the Intracoastal.',
+    intro: 'Cleaning for beach houses, condos, and vacation rentals on the narrow island between the Gulf and the Intracoastal Waterway.',
+    zips: ['33785'],
+    overviewTitle: 'Built around beach-house life',
+    overview: [
+      'In Indian Rocks Beach, most homes are a short walk from the sand. Elevated houses, outdoor stairs, and guest-heavy weekends create a different cleaning pattern from homes on the mainland.',
+      'Set up one route from the beach to a shower and laundry area. Keeping sandy feet and towels on that path protects bedrooms and sofas, and makes each professional clean more effective.',
+    ],
+    priorities: [
+      { heading: 'Stairs and elevated homes', text: 'Tell us how many flights lead to the main living level and whether there is an elevator. Interior stairs can be vacuumed or wiped as part of the visit. Exterior stairs and decks are outside our usual scope.' },
+      { heading: 'Extra beds and sleeper sofas', text: 'Rentals often sleep more people than the bedroom count suggests. List bunk rooms and sleeper sofas in your request, because they affect linens, floors, and the time required.' },
+      { heading: 'Outdoor showers and wet rooms', text: 'An outdoor rinse keeps the worst of the sand out of your drains and tub. Indoors, dry the shower floor and hang towels with space between them to limit musty odors.' },
+      { heading: 'A mid-season reset', text: 'Quick turnovers can miss what is behind furniture and along baseboards. Block a night between bookings for a deep clean, and use the same day to check bulbs, batteries, and worn linens.' },
+    ],
+    services: [
+      { slug: 'deep-cleaning', text: 'A thorough reset between rental periods or before your family arrives.' },
+      { slug: 'recurring-cleaning', text: 'Scheduled cleaning for full-time beach residents.' },
+      { slug: 'move-in-out-cleaning', text: 'Empty-home detail cleaning for a closing or long-term lease.' },
+    ],
+    faqs: [
+      { question: 'What information do you need for a rental turnover?', answer: 'Send the address, bedroom and bathroom counts, total beds, checkout and check-in times, laundry plan, entry method, and restocking list. Photos of the finished setup are helpful too.' },
+      { question: 'How do I keep sand out of the bedrooms?', answer: 'Rinse outside, change before entering the bedrooms, and shake towels outdoors. Use washable mats and vacuum the entry daily during busy beach weeks.' },
+      { question: 'Do you clean after storms or flooding?', answer: 'We can clean a safe, dry home after repairs are complete. Flood water, sewage, mold, and damaged materials require a qualified restoration company first.' },
+    ],
+    nearby: ['belleair-bluffs', 'largo', 'seminole', 'madeira-beach'],
+    relatedPosts: ['how-to-choose-a-cleaning-service-for-your-airbnb-rental', 'what-do-airbnb-guests-notice-about-cleaning-first'],
+    officialSite: { href: 'https://www.indian-rocks-beach.com/', label: 'City of Indian Rocks Beach' },
+  },
+  {
+    slug: 'south-pasadena',
+    name: 'South Pasadena',
+    metaDescription: 'House cleaning in South Pasadena, FL for waterfront condos and homes. Book simple recurring help or a deep clean, with supplies included.',
+    summary: 'Waterfront condos and homes on Boca Ciega Bay, just before the Corey Causeway.',
+    intro: 'Condo and home cleaning on the Boca Ciega Bay peninsula between St. Petersburg, Gulfport, and St. Pete Beach.',
+    zips: ['33707'],
+    overviewTitle: 'Reliable help close to the water',
+    overview: [
+      'South Pasadena is a small waterfront city where condo living is common and many residents are retired. A good cleaning visit here should be easy to arrange, clearly explained, and respectful of building rules.',
+      'If this is your first time hiring a cleaner, start with a short list of what has become difficult, such as scrubbing the shower, changing direction with a heavy vacuum, or reaching behind furniture.',
+    ],
+    priorities: [
+      { heading: 'Condo rules and visitor access', text: 'Ask your association about vendor hours, sign-in, parking, and elevator use. Send us the answers in one message before the first visit. After that, your recurring appointments are much easier.' },
+      { heading: 'Safer floors and bathrooms', text: 'Remove small rugs and cords before mopping, and allow floors to dry before walking on them. Tell us about grab bars, bath seats, or medical equipment that should stay exactly where they are.' },
+      { heading: 'Bay-facing windows', text: 'Morning or evening sun makes dust and smudges easy to see. Interior glass is included with a deep clean. Exterior panes in a high-rise should be handled by the building or a window specialist.' },
+      { heading: 'Sharing the plan with family', text: 'With your permission, a family member can help with booking and quotes. Choose one main contact so changes, access notes, and priorities do not get lost.' },
+    ],
+    services: [
+      { slug: 'recurring-cleaning', text: 'Dependable visits for floors, bathrooms, dusting, and kitchens.' },
+      { slug: 'standard-cleaning', text: 'Try a single visit before choosing a regular schedule.' },
+      { slug: 'move-in-out-cleaning', text: 'Detailed preparation when a condo is sold, rented, or newly purchased.' },
+    ],
+    faqs: [
+      { question: 'Can I stay home during the cleaning?', answer: 'Of course. Choose a comfortable room while we work elsewhere, then switch when we are ready. Please keep to dry areas after floors are mopped.' },
+      { question: 'Do I have to sign up for recurring service?', answer: 'No. You can book a one-time clean. If you decide on regular help later, choose weekly, biweekly, or monthly visits.' },
+      { question: 'Can you move heavy furniture?', answer: 'We clean accessible areas and do not move unusually heavy items. If a space needs to be cleared, arrange that before the visit so nobody is hurt and nothing is damaged.' },
+    ],
+    nearby: ['gulfport', 'st-pete-beach', 'treasure-island', 'st-petersburg'],
+    relatedPosts: ['prepare-home-professional-cleaning', 'how-often-professional-house-cleaning'],
+    officialSite: { href: 'https://www.mysouthpasadena.com/', label: 'City of South Pasadena' },
+  },
+]
+
+export function getLocationBySlug(slug: string) {
+  return locations.find((location) => location.slug === slug)
+}

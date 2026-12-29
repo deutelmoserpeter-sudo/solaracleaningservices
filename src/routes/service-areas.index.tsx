@@ -4,15 +4,16 @@ import { ArrowRight, MapPin } from 'lucide-react'
 import { SiteFooter } from '../components/SiteFooter'
 import { SiteHeader } from '../components/SiteHeader'
 import { SunMark } from '../components/SunMark'
+import { locations } from '../data/locations'
 import { services } from '../data/services'
 
-const pageDescription = 'Explore Solara’s cleaning service areas, from St. Petersburg and Gulfport to Seminole, Largo, and the Gulf beaches. Check your ZIP code for availability.'
+const pageDescription = 'Explore Solara’s cleaning service areas, from St. Petersburg and Gulfport to Largo, Clearwater, and the Gulf beaches. Check your ZIP code for availability.'
 
-export const Route = createFileRoute('/service-areas')({
+export const Route = createFileRoute('/service-areas/')({
   component: ServiceAreasPage,
   head: () => ({
     meta: [
-      { title: 'House Cleaning in St. Petersburg & Nearby Beaches | Solara' },
+      { title: 'Cleaning Service Areas in Pinellas County, FL | Solara' },
       { name: 'description', content: pageDescription },
       { property: 'og:title', content: 'House Cleaning in St. Petersburg & Nearby Communities' },
       { property: 'og:description', content: pageDescription },
@@ -24,8 +25,6 @@ export const Route = createFileRoute('/service-areas')({
     links: [{ rel: 'canonical', href: 'https://solaracleaningfl.com/service-areas' }],
   }),
 })
-
-const serviceAreas = ['St. Petersburg', 'Gulfport', 'St. Pete Beach', 'Treasure Island', 'Madeira Beach', 'Pinellas Park', 'Seminole', 'Largo']
 
 function ServiceAreasPage() {
   const pageUrl = 'https://solaracleaningfl.com/service-areas'
@@ -47,7 +46,7 @@ function ServiceAreasPage() {
           <div>
             <p className="eyebrow"><MapPin size={16} /> Local cleaning, close to home</p>
             <h1>House Cleaning in St. Petersburg &amp; Nearby Communities</h1>
-            <p>Solara Cleaning Services provides professional residential cleaning across St. Petersburg, nearby beach communities, and select cities throughout southern Pinellas County. Enter your ZIP code when requesting a quote to confirm availability for your home.</p>
+            <p>Solara Cleaning Services provides professional residential cleaning across St. Petersburg, nearby beach communities, and cities north to Largo and Clearwater. Enter your ZIP code when requesting a quote to confirm availability for your home.</p>
           </div>
         </section>
 
@@ -55,10 +54,10 @@ function ServiceAreasPage() {
           <div>
             <p className="eyebrow">Our service area</p>
             <h2>Local care,<br /><em>from city to shore.</em></h2>
-            <p>From homes in St. Petersburg and Gulfport to beach communities along the Gulf, our team brings reliable, detail-minded cleaning to these local areas:</p>
+            <p>From homes in St. Petersburg and Gulfport to beach communities along the Gulf, our team brings reliable, detail-minded cleaning to these local areas. Choose yours for cleaning tips, recommended services, and answers to common questions.</p>
           </div>
           <ul className="area-list">
-            {serviceAreas.map((area) => <li key={area}><MapPin size={18} aria-hidden="true" /> {area}</li>)}
+            {locations.map((location) => <li key={location.slug}><MapPin size={18} aria-hidden="true" /><div><h3><a href={`/service-areas/${location.slug}`}>{location.name}</a></h3><p>{location.summary}</p></div></li>)}
           </ul>
         </section>
 
@@ -70,7 +69,7 @@ function ServiceAreasPage() {
           <div className="other-service-links">
             {services.map((service) => {
               const Icon = service.icon
-              return <a href={`/${service.slug}/`} key={service.slug}><Icon size={22} aria-hidden="true" /><span>{service.title}</span><ArrowRight size={19} /></a>
+              return <a href={`/${service.slug}`} key={service.slug}><Icon size={22} aria-hidden="true" /><span>{service.title}</span><ArrowRight size={19} /></a>
             })}
           </div>
         </section>

@@ -7,7 +7,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: 'Solara Cleaning Services | A Cleaner Home, A Brighter Day' },
+      { title: 'Solara Cleaning Services | House Cleaning in St. Petersburg, FL' },
       { name: 'description', content: 'Solara Cleaning Services keeps homes fresh in Pinellas County. Choose recurring, deep, or move-out cleaning and get a free quote.' },
       { name: 'robots', content: 'max-image-preview:large' },
       { name: 'theme-color', content: '#0f4c34' },

@@ -17,7 +17,7 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     "slug": "how-to-remove-sticky-grease-from-kitchen-cabinets",
-    "title": "How to Remove Sticky Grease From Kitchen Cabinets?",
+    "title": "How to Remove Sticky Grease From Kitchen Cabinets",
     "excerpt": "Lift cooking residue from cabinet fronts with gentle tools and a method that protects the finish.",
     "description": "Learn how to remove sticky grease from kitchen cabinets, choose finish-safe cleaners, avoid water damage, and prevent residue from returning.",
     "category": "Kitchen care",
@@ -56,7 +56,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Keep cooking buildup under control",
         "paragraphs": [
           "Wipe fresh splashes once surfaces are cool, and use the range hood as intended during cooking. Clean or replace its filters according to the appliance manual. Regularly cleaning handles and cabinet fronts reduces the chance of a thick sticky film developing.",
-          "For a whole-room routine, see our [kitchen deep-cleaning guide](/blog/how-to-deep-clean-your-kitchen-step-by-step/). When arranging [deep cleaning](/deep-cleaning/), mention greasy cabinet fronts and confirm whether cabinet interiors are a separate task."
+          "For a whole-room routine, see our [kitchen deep-cleaning guide](/blog/how-to-deep-clean-your-kitchen-step-by-step). When arranging [deep cleaning](/deep-cleaning), mention greasy cabinet fronts and confirm whether cabinet interiors are a separate task."
         ],
         "tips": [
           "Identify the finish first",
@@ -73,7 +73,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "how-to-remove-hard-water-spots-from-shower-glass",
-    "title": "How to Remove Hard Water Spots From Shower Glass?",
+    "title": "How to Remove Hard Water Spots From Shower Glass",
     "excerpt": "Understand mineral deposits, choose a glass-safe treatment, and reduce the spotting that returns after showers.",
     "description": "Remove hard water spots from shower glass with coating-aware cleaning, compatible mineral removers, careful rinsing, and daily water removal.",
     "category": "Bathroom care",
@@ -112,7 +112,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Reduce new spots between cleanings",
         "paragraphs": [
           "Squeegee after each shower and use appropriate bathroom ventilation. Removing droplets before they dry reduces the minerals left behind. Follow any coating-maintenance instructions instead of applying an automotive water repellent or unapproved polish.",
-          "See our [bathroom tile and grout guide](/blog/how-to-clean-bathroom-tile-and-grout/) for surrounding surfaces. When booking [deep cleaning](/deep-cleaning/), describe the deposits and any special glass coating so the cleaning scope can be confirmed."
+          "See our [bathroom tile and grout guide](/blog/how-to-clean-bathroom-tile-and-grout) for surrounding surfaces. When booking [deep cleaning](/deep-cleaning), describe the deposits and any special glass coating so the cleaning scope can be confirmed."
         ],
         "tips": [
           "Check for a protective glass coating",
@@ -168,7 +168,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Separate routine cleaning from repair",
         "paragraphs": [
           "Regular dusting can reduce surface buildup, but it cannot correct a leak, damaged finish, or combustion problem. Extensive suspected mold, contamination after flooding, and damaged materials require an assessment beyond ordinary household cleaning.",
-          "Our [home allergy cleaning guide](/blog/cleaning-tips-for-a-home-with-allergies/) covers practical dust control. Tell Solara about recurring stains when you [request a quote](/book-now), and confirm baseboard detailing in the agreed cleaning scope."
+          "Our [home allergy cleaning guide](/blog/cleaning-tips-for-a-home-with-allergies) covers practical dust control. Tell Solara about recurring stains when you [request a quote](/book-now), and confirm baseboard detailing in the agreed cleaning scope."
         ],
         "tips": [
           "Note the location and speed of recurrence",
@@ -185,7 +185,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "how-to-clean-fingerprints-from-stainless-steel-appliances",
-    "title": "How to Clean Fingerprints From Stainless Steel Appliances?",
+    "title": "How to Clean Fingerprints From Stainless Steel Appliances",
     "excerpt": "A gentle routine for smudges and streaks that accounts for brushed metal and fingerprint-resistant coatings.",
     "description": "Clean fingerprints from stainless steel appliances using finish-approved products, soft cloths, grain-aware wiping, and careful drying without damaging coatings.",
     "category": "Kitchen care",
@@ -224,7 +224,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Make touch-point cleaning a small routine",
         "paragraphs": [
           "Wipe handles and frequently touched door areas regularly with the approved method. Use clean cloths and dry the surface after cleaning. Removing fresh smudges gently is easier than letting fingerprints combine with cooking grease.",
-          "For shelves, seals, and safe food handling, see our [refrigerator deep-cleaning guide](/blog/how-to-deep-clean-your-refrigerator-inside-and-out/). Confirm appliance-exterior care and any interior add-ons when arranging [standard cleaning](/standard-cleaning/) or [deep cleaning](/deep-cleaning/)."
+          "For shelves, seals, and safe food handling, see our [refrigerator deep-cleaning guide](/blog/how-to-deep-clean-your-refrigerator-inside-and-out). Confirm appliance-exterior care and any interior add-ons when arranging [standard cleaning](/standard-cleaning) or [deep cleaning](/deep-cleaning)."
         ],
         "tips": [
           "Identify coated versus bare stainless",
@@ -269,7 +269,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: '6. Restock and prevent the next buildup', paragraphs: [
         'Reinstall dry parts and confirm the refrigerator is operating at a safe temperature before returning food. Wipe sticky containers, use secure storage for raw meat, and keep air vents clear. Remove the source of an odor rather than masking it with fragrance.',
-        'Add a quick spill check to your weekly routine. For the rest of the room, follow our [step-by-step kitchen deep-cleaning guide](/blog/how-to-deep-clean-your-kitchen-step-by-step/). If you are booking [deep cleaning](/deep-cleaning/), confirm refrigerator-interior cleaning as a separate scope item before the visit.',
+        'Add a quick spill check to your weekly routine. For the rest of the room, follow our [step-by-step kitchen deep-cleaning guide](/blog/how-to-deep-clean-your-kitchen-step-by-step). If you are booking [deep cleaning](/deep-cleaning), confirm refrigerator-interior cleaning as a separate scope item before the visit.',
       ], tips: ['Keep food cold throughout the clean', 'Let cold glass warm gradually before washing', 'Dry removable parts and seals', 'Follow finish-specific exterior care', 'Confirm interior appliance cleaning before booking'] },
     ],
   },
@@ -303,7 +303,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'Make prevention part of the routine', paragraphs: [
         'Use floor-compatible mats at entrances and suitable protective pads beneath furniture. Check pads for embedded grit and follow your flooring guidance on rug backing. A quick dry clean of high-traffic areas can be more useful than an occasional aggressive scrub.',
-        'When arranging [recurring cleaning](/recurring-cleaning/), share the flooring type, finish, approved products, and any areas of concern. [Request a quote from Solara](/book-now) with those details so the cleaning approach can be confirmed before the appointment.',
+        'When arranging [recurring cleaning](/recurring-cleaning), share the flooring type, finish, approved products, and any areas of concern. [Request a quote from Solara](/book-now) with those details so the cleaning approach can be confirmed before the appointment.',
       ], tips: ['Remove loose grit first', 'Use a finish-approved cleaner', 'Keep moisture to a minimum', 'Blot spills promptly', 'Leave refinishing and damage repair to a flooring professional'] },
     ],
   },
@@ -371,7 +371,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'Maintain the room between deep cleans', paragraphs: [
         'Use bathroom ventilation appropriately and remove excess shower water after use. Follow your installer’s advice on whether the grout needs sealing; not every grout type does, and applying sealer over dirt or dampness is not a cleaning fix.',
-        'For a more thorough room reset, explore Solara’s [deep cleaning](/deep-cleaning/) and [request a quote](/book-now) with your surface details. Confirm the scope in advance: grout restoration, re-caulking, sealing, and mold remediation are separate from ordinary cleaning.',
+        'For a more thorough room reset, explore Solara’s [deep cleaning](/deep-cleaning) and [request a quote](/book-now) with your surface details. Confirm the scope in advance: grout restoration, re-caulking, sealing, and mold remediation are separate from ordinary cleaning.',
       ], tips: ['Identify stone and specialty finishes first', 'Use compatible products and soft brushes', 'Never mix cleaning chemicals', 'Rinse and dry according to product directions', 'Treat repairs and recurring moisture problems separately'] },
     ],
   },
@@ -393,11 +393,11 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: '3. Clean cabinet fronts and backsplash', paragraphs: [
         'Check whether cabinet doors are painted, laminated, sealed wood, or another finish. Use the approved cleaner on a soft cloth and avoid soaking seams, hinges, and unfinished edges. Test a hidden area before tackling greasy spots.',
-        'Wipe handles and pulls, then move to the backsplash. Remove residue gently and rinse where instructed. For tiled surfaces, our [bathroom tile and grout guide](/blog/how-to-clean-bathroom-tile-and-grout/) explains the same important distinction between durable tile and acid-sensitive stone.',
+        'Wipe handles and pulls, then move to the backsplash. Remove residue gently and rinse where instructed. For tiled surfaces, our [bathroom tile and grout guide](/blog/how-to-clean-bathroom-tile-and-grout) explains the same important distinction between durable tile and acid-sensitive stone.',
       ]},
       { heading: '4. Handle appliances one at a time', paragraphs: [
         'Let the stovetop and oven cool completely and follow their manuals for removable parts and cleaning modes. Do not combine oven cleaner with a self-cleaning cycle unless the manufacturer explicitly permits it. Keep liquid away from controls and electrical openings.',
-        'Clean the microwave, dishwasher filter, and range-hood filter only using model-specific instructions. Follow our [refrigerator deep-cleaning guide](/blog/how-to-deep-clean-your-refrigerator-inside-and-out/) for the fridge. Do not pull out heavy appliances or dismantle equipment simply to reach hidden dirt.',
+        'Clean the microwave, dishwasher filter, and range-hood filter only using model-specific instructions. Follow our [refrigerator deep-cleaning guide](/blog/how-to-deep-clean-your-refrigerator-inside-and-out) for the fridge. Do not pull out heavy appliances or dismantle equipment simply to reach hidden dirt.',
       ]},
       { heading: '5. Clean counters and the sink', paragraphs: [
         'Remove crumbs, then use a cleaner compatible with the countertop. Natural stone, engineered stone, wood, and laminate can have different restrictions. Avoid acidic or abrasive products unless your surface guidance specifically allows them.',
@@ -405,11 +405,11 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: '6. Finish with bins and floors', paragraphs: [
         'Empty the trash and clean the bin as its material allows. Vacuum or sweep the floor after the work above is complete, then follow the flooring manufacturer’s instructions for wet cleaning. Let the surface dry before replacing mats and moving around the room.',
-        'If the kitchen has wood flooring, see [how to clean hardwood floors without damaging them](/blog/how-to-clean-hardwood-floors-without-damaging-them/). Wash reusable cloths according to their care labels and store chemicals safely once the job is finished.',
+        'If the kitchen has wood flooring, see [how to clean hardwood floors without damaging them](/blog/how-to-clean-hardwood-floors-without-damaging-them). Wash reusable cloths according to their care labels and store chemicals safely once the job is finished.',
       ]},
       { heading: '7. Keep a realistic maintenance checklist', paragraphs: [
         'A brief daily counter and sink reset makes the next detailed clean easier. Schedule cabinet fronts, filters, and appliance interiors according to use and manufacturer guidance instead of waiting until everything needs attention at once.',
-        'Prefer help with the reset? Explore [deep cleaning from Solara](/deep-cleaning/) and [request a quote](/book-now). Confirm oven interiors, refrigerator interiors, cupboard interiors, and any difficult-access areas individually; a deep-clean booking is not an automatic promise that every appliance task is included.',
+        'Prefer help with the reset? Explore [deep cleaning from Solara](/deep-cleaning) and [request a quote](/book-now). Confirm oven interiors, refrigerator interiors, cupboard interiors, and any difficult-access areas individually; a deep-clean booking is not an automatic promise that every appliance task is included.',
       ], tips: ['Clear surfaces before you begin', 'Work from high areas down to floors', 'Use material-specific products', 'Follow appliance manuals', 'Confirm interior appliance tasks when booking'] },
     ],
   },
@@ -443,7 +443,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'Finish with a guest-eye walkthrough', paragraphs: [
         'Reserve time for inspection rather than using every available minute for cleaning. Walk from the entrance through each room with your property checklist and photograph the finished setup for your own records.',
-        'Need help planning the cleaning side of your rental? Read [how to choose a cleaning service for your Airbnb rental](/blog/how-to-choose-a-cleaning-service-for-your-airbnb-rental/) and [contact Solara](/book-now) to discuss the scope and schedule before booking.',
+        'Need help planning the cleaning side of your rental? Read [how to choose a cleaning service for your Airbnb rental](/blog/how-to-choose-a-cleaning-service-for-your-airbnb-rental) and [contact Solara](/book-now) to discuss the scope and schedule before booking.',
       ], tips: ['Check floors and corners in natural light', 'Inspect bathrooms and beds for stray hair', 'Confirm linens are clean and completely dry', 'Remove trash and check kitchen appliances', 'Restock agreed essentials and verify the final setup'] },
     ],
   },
@@ -477,7 +477,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'Schedule the clean around the handover', paragraphs: [
         'For an empty-home clean, aim for a window after the move and before the agreed inspection or key return. Confirm that water, electricity, and access remain available. Leave enough time to address any questions about the completed checklist.',
-        'Explore Solara’s [move-in and move-out cleaning](/move-in-out-cleaning/) and [request a quote](/book-now) with your property details and agreed scope. Professional cleaning can help with the handover; it is not a promise that a deposit will be returned.',
+        'Explore Solara’s [move-in and move-out cleaning](/move-in-out-cleaning) and [request a quote](/book-now) with your property details and agreed scope. Professional cleaning can help with the handover; it is not a promise that a deposit will be returned.',
       ]},
     ],
   },
@@ -511,7 +511,7 @@ export const blogPosts: BlogPost[] = [
       ], tips: ['Share product restrictions before the visit', 'Ask about vacuum filtration and equipment care', 'Clarify bedding and upholstery tasks separately', 'Keep moisture repairs on a maintenance list', 'Choose a repeatable routine over an occasional rushed clean'] },
       { heading: 'Build a plan you can maintain', paragraphs: [
         'A short written checklist helps keep priorities consistent between appointments. Focus on accessible surfaces and the rooms that need attention most, then adjust the scope as your household needs change.',
-        'Explore [recurring cleaning](/recurring-cleaning/) or [deep cleaning](/deep-cleaning/) with Solara, and [request a quote](/book-now) that notes your preferences. Confirm equipment, products, and exclusions before booking; cleaning is not an allergy treatment or a guarantee of symptom relief.',
+        'Explore [recurring cleaning](/recurring-cleaning) or [deep cleaning](/deep-cleaning) with Solara, and [request a quote](/book-now) that notes your preferences. Confirm equipment, products, and exclusions before booking; cleaning is not an allergy treatment or a guarantee of symptom relief.',
       ]},
     ],
   },
@@ -545,7 +545,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'Start with a trial and inspect the result', paragraphs: [
         'When possible, arrange an initial clean with time to review the property before guests arrive. Use your checklist rather than a general impression, then give specific feedback and update the instructions together.',
-        'For a guest-focused inspection, read [what Airbnb guests notice about cleaning first](/blog/what-do-airbnb-guests-notice-about-cleaning-first/). If your rental is in St. Petersburg or nearby Pinellas County, [contact Solara](/book-now) to discuss cleaning needs and confirm whether your turnover schedule and requested tasks can be accommodated.',
+        'For a guest-focused inspection, read [what Airbnb guests notice about cleaning first](/blog/what-do-airbnb-guests-notice-about-cleaning-first). If your rental is in St. Petersburg or nearby Pinellas County, [contact Solara](/book-now) to discuss cleaning needs and confirm whether your turnover schedule and requested tasks can be accommodated.',
       ]},
     ],
   },
@@ -574,7 +574,7 @@ export const blogPosts: BlogPost[] = [
         'Be candid about the condition. That helps the company recommend the right service and reduces the chance of a mismatch between the quote and the work needed on arrival.',
       ]},
       { heading: 'Cleaning type and frequency', paragraphs: [
-        '[Standard cleaning](/standard-cleaning/) focuses on routine surfaces, kitchens, bathrooms, floors, and general upkeep. [Deep cleaning](/deep-cleaning/) includes more time-intensive detail work. Move-related cleaning may require cabinet and appliance interiors or other handoff details.',
+        '[Standard cleaning](/standard-cleaning) focuses on routine surfaces, kitchens, bathrooms, floors, and general upkeep. [Deep cleaning](/deep-cleaning) includes more time-intensive detail work. Move-related cleaning may require cabinet and appliance interiors or other handoff details.',
         'Weekly or biweekly cleaning often keeps buildup lower than occasional visits. Monthly service leaves more time for dust, grime, and pet hair to collect. Ask whether the first appointment differs from recurring visits and whether frequency affects the rate.',
       ]},
       { heading: 'Add-ons and special requests', paragraphs: ['Tasks outside a company’s standard checklist add time and may carry a separate charge. Confirm add-ons before the appointment so the quote and schedule account for them. Common requests include:'], tips: [
@@ -595,7 +595,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       { heading: 'The short answer', paragraphs: [
         'Standard cleaning maintains a home that is already in generally good condition. Deep cleaning is a more detailed reset for buildup and areas that do not receive attention during routine upkeep.',
-        'Neither is automatically better. If you want dependable ongoing care, [standard cleaning](/standard-cleaning/) may be enough. If you are starting from accumulated dust, residue, or neglected detail areas, [deep cleaning](/deep-cleaning/) is usually the stronger first step.',
+        'Neither is automatically better. If you want dependable ongoing care, [standard cleaning](/standard-cleaning) may be enough. If you are starting from accumulated dust, residue, or neglected detail areas, [deep cleaning](/deep-cleaning) is usually the stronger first step.',
       ]},
       { heading: 'What standard cleaning includes', paragraphs: ['A standard clean focuses on the rooms and surfaces used every day. Exact checklists vary, so review what is included before booking. Typical tasks include:'], tips: [
         'Dusting accessible furniture and surfaces', 'Cleaning kitchen counters, sinks, stovetops, and appliance exteriors', 'Cleaning toilets, showers, tubs, sinks, and mirrors', 'Vacuuming carpets and rugs', 'Mopping hard floors', 'Emptying household trash and making beds',
@@ -617,7 +617,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'How to choose confidently', paragraphs: [
         'Consider when the home last received a thorough cleaning, which areas bother you most, and whether there is visible buildup. Ask what the provider’s checklist includes.',
-        'Solara offers [Standard Cleaning](/standard-cleaning/) and [Deep Cleaning](/deep-cleaning/) across St. Petersburg and nearby Pinellas County. Describe the condition when you [request your quote](/book-now) so the appropriate service can be recommended.',
+        'Solara offers [Standard Cleaning](/standard-cleaning) and [Deep Cleaning](/deep-cleaning) across St. Petersburg and nearby Pinellas County. Describe the condition when you [request your quote](/book-now) so the appropriate service can be recommended.',
       ]},
     ],
   },
@@ -630,7 +630,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       { heading: 'There is no universal schedule', paragraphs: [
         'The right frequency depends on how quickly your home gets dirty and how much cleaning you want to handle yourself. Household size, pets, children, work schedules, entertaining, and open windows can change the answer.',
-        'A practical schedule keeps kitchens, bathrooms, dust, and floors under control without paying for more service than you need. Solara’s [Recurring Cleaning](/recurring-cleaning/) options are designed around that real-life rhythm.',
+        'A practical schedule keeps kitchens, bathrooms, dust, and floors under control without paying for more service than you need. Solara’s [Recurring Cleaning](/recurring-cleaning) options are designed around that real-life rhythm.',
       ]},
       { heading: 'Weekly cleaning', paragraphs: [
         'Weekly cleaning is best for homes that show use quickly. With seven days between visits, pet hair, crumbs, bathroom residue, and floor traffic have less time to build up.',
@@ -657,7 +657,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { heading: 'Adjust after a few visits', paragraphs: [
         'Begin with the schedule that matches the home today. If dirt returns quickly or cleaning still consumes too much weekend time, shorten the interval. If the home remains in good condition, a longer interval may be enough.',
-        'Explore Solara’s [Recurring Cleaning service](/recurring-cleaning/) or [get an instant quote](/book-now) for weekly, biweekly, monthly, or one-time cleaning in St. Petersburg and Pinellas County.',
+        'Explore Solara’s [Recurring Cleaning service](/recurring-cleaning) or [get an instant quote](/book-now) for weekly, biweekly, monthly, or one-time cleaning in St. Petersburg and Pinellas County.',
       ]},
     ],
   },

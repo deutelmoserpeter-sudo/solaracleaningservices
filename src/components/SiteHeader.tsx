@@ -44,7 +44,7 @@ export function SiteHeader() {
             {services.map((service) => {
               const ServiceIcon = service.icon
               return (
-                <a href={`/${service.slug}/`} key={service.slug} onClick={closeMenu}>
+                <a href={`/${service.slug}`} key={service.slug} onClick={closeMenu}>
                   <span className="service-menu-number">{service.number}</span>
                   <span className="service-menu-icon"><ServiceIcon size={19} aria-hidden="true" /></span>
                   <span className="service-menu-copy">

@@ -42,8 +42,8 @@ function FaqPage() {
           <div className="faq-page-rays" aria-hidden="true" />
           <div>
             <p className="eyebrow"><Sparkles size={16} /> Helpful details, no guesswork</p>
-            <h1>Questions,<br /><em>answered.</em></h1>
-            <p>Everything you may want to know before we arrive, while we care for your space, and after the finishing touches.</p>
+            <h1>House Cleaning <br /><em>questions, answered</em></h1>
+            <p>Find out how pricing, supplies, pets, access, cancellations, and recurring cleaning work at Solara, plus which parts of St. Petersburg and Pinellas County we serve.</p>
           </div>
         </section>
 

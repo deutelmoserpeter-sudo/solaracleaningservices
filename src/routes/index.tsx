@@ -9,13 +9,14 @@ import {
 import { useEffect, useState } from 'react'
 
 import { FaqList } from '../components/FaqList'
-import { SiteFooter } from '../components/SiteFooter'
+import { googleBusinessProfileUrl, SiteFooter } from '../components/SiteFooter'
 import { SiteHeader } from '../components/SiteHeader'
 import { SunMark } from '../components/SunMark'
 import { faqQuestions } from '../data/faqs'
+import { locations } from '../data/locations'
 import { services } from '../data/services'
 
-const pageDescription = 'Solara Cleaning Services keeps homes fresh in Pinellas County. Choose recurring, deep, or move-out cleaning and get a free quote.'
+const pageDescription = 'House cleaning services in Pinellas County, FL, including St. Petersburg. Book standard, deep, or recurring cleaning with insured, vetted cleaners.'
 
 function ShieldHeartIcon() {
   return (
@@ -41,9 +42,9 @@ export const Route = createFileRoute('/')({
   component: HomePage,
   head: () => ({
     meta: [
-      { title: 'House Cleaning Services St. Petersburg, FL | Solara Cleaning' },
+      { title: 'House Cleaning Services in Pinellas County, FL | Solara' },
       { name: 'description', content: pageDescription },
-      { property: 'og:title', content: 'House Cleaning Services in St. Petersburg, FL | Solara' },
+      { property: 'og:title', content: 'House Cleaning Services in Pinellas County, FL | Solara' },
       { property: 'og:description', content: pageDescription },
       { name: 'twitter:description', content: pageDescription },
       { property: 'og:type', content: 'website' },
@@ -118,8 +119,9 @@ function HomePage() {
         telephone: '+1-727-594-8636',
         email: 'hello@solaracleaningfl.com',
         description: 'Professional residential and small-office cleaning serving St. Petersburg and surrounding areas in Pinellas County, Florida.',
-        areaServed: { '@type': 'AdministrativeArea', name: 'Pinellas County, Florida' },
-        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Cleaning services', itemListElement: services.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.title, url: `https://solaracleaningfl.com/${service.slug}/` } })) },
+        areaServed: [...locations.map((location) => ({ '@type': 'Place', name: `${location.name}, Florida` })), { '@type': 'AdministrativeArea', name: 'Pinellas County, Florida' }],
+        sameAs: [googleBusinessProfileUrl],
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Cleaning services', itemListElement: services.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.title, url: `https://solaracleaningfl.com/${service.slug}` } })) },
       }).replace(/</g, '\\u003c') }} />
       <div className="announcement">
         <span>Now welcoming new recurring clients</span>
@@ -132,9 +134,9 @@ function HomePage() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy reveal reveal-one">
             <span className="mobile-home-rays" aria-hidden="true" />
-            <h1 id="hero-title">A cleaner home.<br /><em>A brighter day.</em></h1>
+            <h1 id="hero-title">House Cleaning <br />Services <br /><em>in Pinellas&nbsp;County</em></h1>
             <p className="hero-intro">
-              Proudly serving Pinellas County. Our trusted cleaners keep your home fresh and welcoming, giving you more time to enjoy what matters.
+              Solara is a local, family-owned cleaning company serving St. Petersburg and Pinellas County. Our insured, vetted cleaners bring the supplies for one-time, recurring, deep, and move-in/out cleaning.
             </p>
             <TrustFeatures />
           </div>
@@ -171,18 +173,18 @@ function HomePage() {
         <section className="services section" id="services">
           <div className="section-heading services-heading">
             <div className="services-heading-title">
-              <p className="eyebrow">Ways we can help</p>
-              <h2>An experience,<br /><em>tailored to you</em></h2>
+              <p className="eyebrow">Our cleaning services</p>
+              <h2>House cleaning,<br /><em>tailored to you</em></h2>
             </div>
             <div className="services-heading-note">
               <Sparkles size={24} aria-hidden="true" />
-              <p>Choose the level of care your space needs. Every visit comes with our detailed checklist and happy-home guarantee.</p>
+              <p>Compare our home, move, office, and post-construction cleaning services. Each page lists what is included, room by room, so you know what to expect.</p>
             </div>
           </div>
 
           <div className="service-list">
             {services.map((service) => (
-              <a className="service-card" href={`/${service.slug}/`} key={service.number}>
+              <a className="service-card" href={`/${service.slug}`} key={service.number}>
                 <div className="service-card-top">
                   <span className="service-number">{service.number}</span>
                   <span className="service-card-arrow" aria-hidden="true"><ArrowRight /></span>
@@ -236,7 +238,7 @@ function HomePage() {
           <div className="review-side">
             <p className="eyebrow">Google reviews</p>
             <h2>Loved by busy<br /><em>local households.</em></h2>
-            <div className="review-stat"><strong className="google-rating">5.0 ★ (24 Google reviews)</strong></div>
+            <div className="review-stat"><strong className="google-rating">5.0 ★ (25 Google reviews)</strong></div>
             <div className="review-stat"><strong>100%</strong><span>Insured &amp; Vetted</span></div>
             <a className="button button-dark google-reviews-link" href={googleReviewsUrl} target="_blank" rel="noreferrer">READ ALL REVIEWS ON GOOGLE <ArrowRight size={17} /></a>
             <small className="google-attribution">Reviews provided by Google Maps</small>
