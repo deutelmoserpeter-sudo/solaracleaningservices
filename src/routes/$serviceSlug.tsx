@@ -90,7 +90,7 @@ function ServicePage() {
           <div className="service-detail-copy">
             <a className="service-back-link" href="/#services"><ArrowLeft size={17} /> All services</a>
             <p className="eyebrow"><Sparkles size={17} /> Solara service guide</p>
-            <h1>{service.h1.replace('St. ', 'St.\u00a0')}</h1>
+            <h1>{service.h1}</h1>
             <p>{service.intro}</p>
             <div className="hero-actions">
               <a className="button button-dark" href="/book-now">BOOK NOW <ArrowRight size={18} /></a>

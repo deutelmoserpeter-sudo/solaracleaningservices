@@ -14,6 +14,7 @@ import { googleBusinessProfileUrl, SiteFooter } from '../components/SiteFooter'
 import { SiteHeader } from '../components/SiteHeader'
 import { SunMark } from '../components/SunMark'
 import { faqQuestions } from '../data/faqs'
+import { locations } from '../data/locations'
 import { services } from '../data/services'
 
 const pageDescription = 'House cleaning services in St. Petersburg, FL. Book standard, deep, recurring, or move-out cleaning with insured, vetted cleaners. Get an instant quote.'
@@ -119,7 +120,7 @@ function HomePage() {
         telephone: '+1-727-594-8636',
         email: 'hello@solaracleaningfl.com',
         description: 'Professional residential and small-office cleaning serving St. Petersburg and surrounding areas in Pinellas County, Florida.',
-        areaServed: [{ '@type': 'City', name: 'St. Petersburg, Florida' }, { '@type': 'AdministrativeArea', name: 'Pinellas County, Florida' }],
+        areaServed: [...locations.map((location) => ({ '@type': 'Place', name: `${location.name}, Florida` })), { '@type': 'AdministrativeArea', name: 'Pinellas County, Florida' }],
         sameAs: [googleBusinessProfileUrl],
         hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Cleaning services', itemListElement: services.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.title, url: `https://solaracleaningfl.com/${service.slug}` } })) },
       }).replace(/</g, '\\u003c') }} />
@@ -220,7 +221,7 @@ function HomePage() {
             { heading: 'Which cleaning do I need?', text: <>Choose <a href="/standard-cleaning">standard cleaning</a> for a home in good shape, <a href="/deep-cleaning">deep cleaning</a> for buildup or a first visit, and <a href="/move-in-out-cleaning">move-in/out cleaning</a> for an empty home. Not sure? Our <a href="/blog/standard-cleaning-vs-deep-cleaning">standard vs. deep cleaning guide</a> compares them.</> },
             { heading: 'How much does it cost?', text: <>Your price depends on bedrooms, bathrooms, the type of clean, and add-ons. <a href="/recurring-cleaning">Recurring service</a> saves 15% weekly, 10% biweekly, or 5% monthly. See <a href="/blog/house-cleaning-cost-st-petersburg-fl">what affects house cleaning costs</a> or <a href="/book-now">get an instant quote</a>.</> },
             { heading: 'What happens on cleaning day?', text: <>We arrive with supplies and follow the checklist for your service. You do not need to be home; many clients share a door code or lockbox. Clear surfaces and secure pets first, and see <a href="/blog/prepare-home-professional-cleaning">how to prepare for a cleaning</a> for more tips.</> },
-            { heading: 'Where do you clean?', text: <>We serve St. Petersburg, Gulfport, St. Pete Beach, Treasure Island, Madeira Beach, Pinellas Park, Seminole, and Largo. Visit our <a href="/service-areas">service areas page</a> or enter your ZIP code when you book to confirm availability.</> },
+            { heading: 'Where do you clean?', text: <>We serve St. Petersburg, St. Pete Beach, Treasure Island, Tierra Verde, Madeira Beach, Clearwater, Largo, Pinellas Park, Seminole, Gulfport, Kenneth City, Belleair, Belleair Bluffs, Indian Rocks Beach, and South Pasadena. Visit our <a href="/service-areas">service areas page</a> or enter your ZIP code when you book to confirm availability.</> },
           ]}
         />
 

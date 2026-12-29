@@ -13,7 +13,7 @@ export const faqQuestions: FaqQuestion[] = [
   {
     category: 'Before your clean',
     question: 'What areas do you serve?',
-    answer: 'We clean homes in St. Petersburg, Gulfport, St. Pete Beach, Treasure Island, Madeira Beach, Pinellas Park, Seminole, and Largo. Enter your ZIP code when booking to confirm availability at your address.',
+    answer: 'We clean homes in St. Petersburg, St. Pete Beach, Treasure Island, Tierra Verde, Madeira Beach, Clearwater, Largo, Pinellas Park, Seminole, Gulfport, Kenneth City, Belleair, Belleair Bluffs, Indian Rocks Beach, and South Pasadena. Enter your ZIP code when booking to confirm availability at your address.',
   },
   {
     category: 'Before your clean',

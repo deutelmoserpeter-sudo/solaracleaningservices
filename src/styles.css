@@ -564,6 +564,34 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .nav-services:hover .services-trigger svg, .nav-services:focus-within .services-trigger svg { transform: rotate(180deg); }
 }
 
+/* Locations */
+.location-page .faq-page-hero > div > p { max-width: 720px; margin: 34px 0 0; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.6; }
+.location-page .service-faq h2 { font-size: clamp(40px, 4.2vw, 64px); line-height: 1; }
+.location-page .service-faq-heading > p:last-child { margin-top: 24px; }
+.area-list h3 a { text-decoration: underline; text-underline-offset: 4px; }
+.location-actions { margin-top: 36px; }
+.location-overview { display: grid; grid-template-columns: 1.15fr .85fr; align-items: start; gap: clamp(45px, 7vw, 110px); background: var(--beige); }
+.location-overview h2 { margin-bottom: 28px; font-size: clamp(44px, 4.8vw, 74px); }
+.location-overview > div > p:not(.eyebrow) { max-width: 680px; margin: 0 0 18px; font-size: 17px; line-height: 1.75; }
+.location-facts { padding: 32px; border: 2px solid var(--ink); background: var(--white); box-shadow: 10px 10px 0 var(--palm-dark); }
+.location-facts h3 { margin: 0 0 18px; display: flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 26px; text-transform: uppercase; }
+.location-facts dl { margin: 0 0 20px; }
+.location-facts dl > div { padding: 13px 0; display: grid; grid-template-columns: 110px 1fr; gap: 16px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.6; }
+.location-facts dt { font-weight: 700; }
+.location-facts dd { margin: 0; }
+.location-facts p { margin: 0 0 12px; font-size: 14px; line-height: 1.65; }
+.location-facts p a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.location-services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+.location-services article { padding-top: 22px; border-top: 2px solid var(--sun); }
+.location-services h3 { margin: 0 0 12px; font-family: var(--display); font-size: 26px; line-height: 1.15; text-transform: uppercase; }
+.location-services h3 a { display: inline-flex; align-items: center; gap: 10px; }
+.location-services h3 a:hover { color: var(--sun); }
+.location-services p { margin: 0; font-size: 16px; line-height: 1.7; }
+.location-nearby { padding-block: 70px; background: var(--white); }
+.location-nearby h2 { margin-bottom: 28px; font-size: clamp(34px, 3.4vw, 50px); }
+.location-nearby ul { margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px 34px; list-style: none; }
+.location-nearby a { display: inline-flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
 /* Guides */
 .guide-section { background: var(--white); }
 .guide-section h2 { font-size: clamp(46px, 5vw, 78px); }
@@ -812,7 +840,8 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .service-detail-copy h1 { font-size: 44px; line-height: .96; }
   .service-areas-hero h1 { font-size: 52px; }
   .area-list { grid-template-columns: 1fr; }
-  .guide-heading, .guide-grid { grid-template-columns: 1fr; }
+  .guide-heading, .guide-grid, .location-overview, .location-services { grid-template-columns: 1fr; }
+  .location-facts { padding: 26px 22px; }
   .guide-grid article { padding: 24px 22px; }
   .service-detail-copy > p:not(.eyebrow) { font-size: 17px; }
   .service-detail-rays { top: -175px; right: -150px; width: 500px; }

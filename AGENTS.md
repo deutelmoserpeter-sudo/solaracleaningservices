@@ -35,6 +35,7 @@ The quote form posts URL-encoded data to `/__forms.html`. The form name and ever
 
 - Page URLs never end in a slash. `src/server.ts` permanently redirects slash URLs, so links, canonicals, structured data, and `public/sitemap.xml` must all use the no-slash form. Mixing the two caused Google indexing problems.
 - Unknown service and article slugs throw `notFound()` so they return a real 404.
+- City pages live in `src/data/locations.ts` and render at `/service-areas/<slug>`. By the owner's request they stay out of the header and footer; the Service Areas page links to them so they can be crawled. Keep each city's content distinct, and add new cities to `public/sitemap.xml`.
 - Every service needs an entry in `src/data/serviceGuides.ts`, and every article needs one in `src/data/blogExtras.ts` and `public/sitemap.xml`.
 
 ## Commands
