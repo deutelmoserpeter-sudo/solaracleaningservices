@@ -9,6 +9,8 @@ import { SunMark } from '../components/SunMark'
 import { getBlogPost } from '../data/blog'
 import type { CityLocation } from '../data/locations'
 import { getLocationBySlug } from '../data/locations'
+import { locationDetails } from '../data/locationDetails'
+import { cleaningComparison } from '../data/serviceGuides'
 import { getServiceBySlug } from '../data/services'
 
 const siteUrl = 'https://solaracleaningfl.com'
@@ -64,6 +66,8 @@ function LocationPage() {
   if (!location) return <LocationNotFound />
 
   const { name } = location
+  const details = locationDetails[location.slug]
+  const faqs = [...location.faqs, ...details.faqs]
   const pageUrl = `${siteUrl}/service-areas/${location.slug}`
   const heading = getHeading(location)
   const structuredData = [
@@ -73,7 +77,7 @@ function LocationPage() {
       { '@type': 'ListItem', position: 2, name: 'Service Areas', item: `${siteUrl}/service-areas` },
       { '@type': 'ListItem', position: 3, name, item: pageUrl },
     ] },
-    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: location.faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
   ]
 
   return (
@@ -125,6 +129,8 @@ function LocationPage() {
           })}
         />
 
+        <GuideSection id="local-areas" eyebrow="Areas and home types" title={details.areasTitle} items={details.areas} />
+
         <section className="other-services section">
           <div className="other-services-heading">
             <p className="eyebrow">Recommended services</p>
@@ -145,13 +151,36 @@ function LocationPage() {
           <a className="text-link service-area-link" href="/#services">Compare all cleaning services <ArrowRight size={17} /></a>
         </section>
 
+        <section className="location-compare section" aria-labelledby="compare-title">
+          <h2 id="compare-title">What each clean includes</h2>
+          <table>
+            <thead>
+              <tr><th scope="col">Task</th><th scope="col"><a href="/standard-cleaning">Standard</a></th><th scope="col"><a href="/deep-cleaning">Deep</a></th><th scope="col"><a href="/move-in-out-cleaning">Move in/out</a></th></tr>
+            </thead>
+            <tbody>
+              {cleaningComparison.map((row) => <tr key={row.task}><th scope="row">{row.task}</th><td>{row.standard}</td><td>{row.deep}</td><td>{row.move}</td></tr>)}
+            </tbody>
+          </table>
+          <p>Recurring visits are 15% off weekly, 10% off biweekly, or 5% off monthly. Add-ons must be chosen when you book.</p>
+        </section>
+
+        <section className="location-routine section" aria-labelledby="routine-title">
+          <div>
+            <p className="eyebrow">Between cleanings</p>
+            <h2 id="routine-title">{details.routineTitle}</h2>
+          </div>
+          <dl>
+            {details.routine.map((step) => <div key={step.heading}><dt>{step.heading}</dt><dd>{step.text}</dd></div>)}
+          </dl>
+        </section>
+
         <section className="service-faq section" aria-labelledby="location-faq-title">
           <div className="service-faq-heading">
             <p className="eyebrow">Good to know</p>
             <h2 id="location-faq-title">{name} cleaning questions</h2>
             <p>See our <a href="/faq">full cleaning FAQ</a> for pricing, pets, supplies, and cancellations.</p>
           </div>
-          <FaqList items={location.faqs.map((faq) => ({ ...faq, category: name }))} />
+          <FaqList items={faqs.map((faq) => ({ ...faq, category: name }))} />
         </section>
 
         <nav className="location-nearby section" aria-labelledby="nearby-title">

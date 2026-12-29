@@ -43,9 +43,9 @@ export const Route = createFileRoute('/')({
   component: HomePage,
   head: () => ({
     meta: [
-      { title: 'House Cleaning Services St. Petersburg, FL | Solara Cleaning' },
+      { title: 'Top-Rated House Cleaning Services in St. Petersburg | Solara' },
       { name: 'description', content: pageDescription },
-      { property: 'og:title', content: 'House Cleaning Services in St. Petersburg, FL | Solara' },
+      { property: 'og:title', content: 'Top-Rated House Cleaning Services in St. Petersburg | Solara' },
       { property: 'og:description', content: pageDescription },
       { name: 'twitter:description', content: pageDescription },
       { property: 'og:type', content: 'website' },
@@ -135,7 +135,7 @@ function HomePage() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy reveal reveal-one">
             <span className="mobile-home-rays" aria-hidden="true" />
-            <h1 id="hero-title">House Cleaning Services <br /><em>in St. Petersburg</em></h1>
+            <h1 id="hero-title">Top-Rated House Cleaning Services <br /><em>In St.&nbsp;Petersburg</em></h1>
             <p className="hero-intro">
               Solara is a local, family-owned cleaning company serving St. Petersburg and Pinellas County. Our insured, vetted cleaners bring the supplies for one-time, recurring, deep, and move-in/out cleaning.
             </p>

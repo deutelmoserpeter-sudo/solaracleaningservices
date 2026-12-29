@@ -5,6 +5,16 @@ export type ServiceGuide = {
   relatedPosts: string[]
 }
 
+// Compared on city pages. Keep in step with the checklists in services.ts.
+export const cleaningComparison: { task: string; standard: string; deep: string; move: string }[] = [
+  { task: 'Kitchen, bathrooms, dusting, and floors', standard: 'Included', deep: 'Included', move: 'Included' },
+  { task: 'Baseboards, doors, and trim', standard: 'Not included', deep: 'Included', move: 'Included' },
+  { task: 'Interior window glass', standard: 'Add-on', deep: 'Included', move: 'Included' },
+  { task: 'Ceiling fans and fan blades', standard: 'Add-on', deep: 'Included', move: 'Included' },
+  { task: 'Inside oven and refrigerator', standard: 'Add-on', deep: 'Add-on', move: 'Included' },
+  { task: 'Inside empty cabinets', standard: 'Add-on', deep: 'Add-on', move: 'Included' },
+]
+
 export const serviceGuides: Record<string, ServiceGuide> = {
   'standard-cleaning': {
     title: 'Planning a standard house cleaning',

@@ -89,7 +89,7 @@ img { display: block; max-width: 100%; }
 @keyframes promise-scroll { to { transform: translateX(-50%); } }
 .eyebrow { margin: 0 0 22px; display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .hero h1, .section h2, .final-cta h2 { margin: 0; font-family: var(--display); font-weight: 700; line-height: .92; letter-spacing: -.035em; text-transform: uppercase; }
-.hero h1 { max-width: 810px; font-size: clamp(60px, 6.4vw, 108px); }
+.hero h1 { max-width: 810px; font-size: clamp(48px, 5.3vw, 90px); }
 .mobile-home-rays { display: none; }
 .hero h1 em, .section h2 em { font-family: var(--script); font-weight: 400; letter-spacing: 0; text-transform: none; }
 .hero h1 em { color: var(--pink); text-shadow: 2px 2px 0 var(--sun); }
@@ -592,6 +592,19 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
 .location-nearby ul { margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px 34px; list-style: none; }
 .location-nearby a { display: inline-flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 
+.location-compare { background: var(--beige); }
+.location-compare h2, .location-routine h2 { margin-bottom: 32px; font-size: clamp(42px, 4.4vw, 68px); }
+.location-compare table { width: 100%; border: 2px solid var(--ink); border-collapse: collapse; background: var(--white); font-size: 16px; line-height: 1.5; }
+.location-compare th, .location-compare td { padding: 16px 20px; border-top: 1px solid var(--line); text-align: left; }
+.location-compare thead th { border: 0; background: var(--sun); }
+.location-compare thead a { text-decoration: underline; text-underline-offset: 4px; }
+.location-compare > p { margin: 22px 0 0; font-size: 16px; line-height: 1.7; }
+.location-routine { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(35px, 7vw, 110px); background: var(--white); }
+.location-routine dl { margin: 0; }
+.location-routine dl > div { padding: 24px 0; border-top: 2px solid var(--ink); }
+.location-routine dt { font-family: var(--display); font-size: 25px; font-weight: 700; text-transform: uppercase; }
+.location-routine dd { margin: 10px 0 0; font-size: 16px; line-height: 1.75; }
+
 /* Guides */
 .guide-section { background: var(--white); }
 .guide-section h2 { font-size: clamp(46px, 5vw, 78px); }
@@ -724,7 +737,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .hero-sun { display: none; }
   .mobile-home-rays { position: absolute; z-index: 0; top: 28%; left: 72%; width: 820px; aspect-ratio: 1; display: block; border-radius: 50%; opacity: .18; background: repeating-conic-gradient(from 8deg, var(--sun) 0deg 8deg, transparent 8deg 19deg); pointer-events: none; animation: mobile-ray-drift 30s linear infinite; }
   @keyframes mobile-ray-drift { from { transform: translate(-50%, -50%) rotate(0); } to { transform: translate(-50%, -50%) rotate(360deg); } }
-  .hero h1 { font-size: clamp(56px, 12vw, 92px); }
+  .hero h1 { font-size: clamp(52px, 10vw, 84px); }
   .hero-visual { width: min(88vw, 590px); margin-left: 0; justify-self: center; }
   .hero-quote-card { min-height: 560px; }
   .desktop-trust-row { display: none; }
@@ -815,7 +828,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .main-nav { font-size: 28px; }
   .hero { gap: 68px; }
   .mobile-home-rays { top: 24%; left: 78%; width: min(175vw, 680px); opacity: .15; }
-  .hero h1 { max-width: 100%; font-size: clamp(42px, 13vw, 56px); line-height: .96; }
+  .hero h1 { max-width: 100%; font-size: clamp(34px, 11.4vw, 54px); line-height: .96; }
   .hero-intro { width: 100%; max-width: 38rem; margin: 22px 0 0; font-size: 16px; line-height: 1.65; overflow-wrap: break-word; }
   .hero-actions { flex-direction: column; align-items: stretch; gap: 15px; }
   .hero-actions .text-link { align-self: flex-start; }
@@ -840,7 +853,9 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .service-detail-copy h1 { font-size: 44px; line-height: .96; }
   .service-areas-hero h1 { font-size: 52px; }
   .area-list { grid-template-columns: 1fr; }
-  .guide-heading, .guide-grid, .location-overview, .location-services { grid-template-columns: 1fr; }
+  .guide-heading, .guide-grid, .location-overview, .location-services, .location-routine { grid-template-columns: 1fr; }
+  .location-compare table { font-size: 12px; }
+  .location-compare th, .location-compare td { padding: 12px 7px; }
   .location-facts { padding: 26px 22px; }
   .guide-grid article { padding: 24px 22px; }
   .service-detail-copy > p:not(.eyebrow) { font-size: 17px; }
