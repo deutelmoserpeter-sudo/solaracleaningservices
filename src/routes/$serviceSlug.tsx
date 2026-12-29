@@ -35,6 +35,13 @@ export const Route = createFileRoute('/$serviceSlug')({
   },
 })
 
+// Frequency IDs match the homepage quote form and the booking provider.
+const recurringDiscounts = [
+  { name: 'Weekly', percent: 15, frequencyId: '3' },
+  { name: 'Biweekly', percent: 10, frequencyId: '4' },
+  { name: 'Monthly', percent: 5, frequencyId: '2' },
+]
+
 function ServiceNotFound() {
   return (
     <div className="site-shell service-page-shell">
@@ -92,6 +99,17 @@ function ServicePage() {
             <p className="eyebrow"><Sparkles size={17} /> Solara service guide</p>
             <h1>{service.h1}</h1>
             <p>{service.intro}</p>
+            {service.slug === 'recurring-cleaning' && (
+              <ul className="recurring-discounts" aria-label="Recurring cleaning discounts">
+                {recurringDiscounts.map((discount) => (
+                  <li key={discount.name}>
+                    <a href={`/book-now?frequency_id=${discount.frequencyId}`}>
+                      <span>{discount.name}</span> <strong>{discount.percent}% off</strong> <small>recurring service</small>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
             <div className="hero-actions">
               <a className="button button-dark" href="/book-now">BOOK NOW <ArrowRight size={18} /></a>
               <a className="text-link" href="#details">See what’s included <span>↓</span></a>

@@ -204,7 +204,7 @@ export const services: CleaningService[] = [
     shortTitle: 'Recurring clean',
     note: 'Our most-loved service',
     text: 'Weekly, biweekly, or monthly care tailored to your routine so your home stays consistently fresh.',
-    intro: 'Weekly, biweekly, or monthly house cleaning with a consistent checklist, notes on your priorities, and up to 15% off each visit.',
+    intro: 'Weekly, biweekly, or monthly house cleaning with a consistent checklist and notes on your priorities. The more often we clean, the more you save.',
     description: 'Recurring service creates an easy rhythm for your home. After learning your priorities, we return on a weekly, biweekly, or monthly schedule with a consistent plan that keeps mess and buildup from piling up.',
     idealFor: 'Families, professionals, pet owners, and anyone who wants cleaning handled on a reliable schedule.',
     image: '/images/recurring-cleaning-540.jpg',

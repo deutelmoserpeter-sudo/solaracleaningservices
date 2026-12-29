@@ -16,7 +16,7 @@ import { faqQuestions } from '../data/faqs'
 import { locations } from '../data/locations'
 import { services } from '../data/services'
 
-const pageDescription = 'House cleaning services in St. Petersburg, FL. Book standard, deep, recurring, or move-out cleaning with insured, vetted cleaners. Get an instant quote.'
+const pageDescription = 'House cleaning services in Pinellas County, FL, including St. Petersburg. Book standard, deep, or recurring cleaning with insured, vetted cleaners.'
 
 function ShieldHeartIcon() {
   return (
@@ -42,9 +42,9 @@ export const Route = createFileRoute('/')({
   component: HomePage,
   head: () => ({
     meta: [
-      { title: 'House Cleaning Services in St. Petersburg, FL | Solara' },
+      { title: 'House Cleaning Services in Pinellas County, FL | Solara' },
       { name: 'description', content: pageDescription },
-      { property: 'og:title', content: 'House Cleaning Services in St. Petersburg, FL | Solara' },
+      { property: 'og:title', content: 'House Cleaning Services in Pinellas County, FL | Solara' },
       { property: 'og:description', content: pageDescription },
       { name: 'twitter:description', content: pageDescription },
       { property: 'og:type', content: 'website' },
@@ -134,7 +134,7 @@ function HomePage() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy reveal reveal-one">
             <span className="mobile-home-rays" aria-hidden="true" />
-            <h1 id="hero-title">House Cleaning <br />Services <br /><em>in St.&nbsp;Petersburg</em></h1>
+            <h1 id="hero-title">House Cleaning <br />Services <br /><em>in Pinellas&nbsp;County</em></h1>
             <p className="hero-intro">
               Solara is a local, family-owned cleaning company serving St. Petersburg and Pinellas County. Our insured, vetted cleaners bring the supplies for one-time, recurring, deep, and move-in/out cleaning.
             </p>
