@@ -33,6 +33,10 @@ The quote form posts URL-encoded data to `/__forms.html`. The form name and ever
 - The design takes inspiration from warm, editorial cleaning brands without copying the reference company's identity or content.
 - The phone number, email address, service area, and company name are polished placeholders and should be replaced with the owner's real business details before launch.
 
+- Page URLs never end in a slash. `src/server.ts` permanently redirects slash URLs, so links, canonicals, structured data, and `public/sitemap.xml` must all use the no-slash form. Mixing the two caused Google indexing problems.
+- Unknown service and article slugs throw `notFound()` so they return a real 404.
+- Every service needs an entry in `src/data/serviceGuides.ts`, and every article needs one in `src/data/blogExtras.ts` and `public/sitemap.xml`.
+
 ## Commands
 
 - `pnpm dev` starts local development.

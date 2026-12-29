@@ -9,13 +9,14 @@ import {
 import { useEffect, useState } from 'react'
 
 import { FaqList } from '../components/FaqList'
-import { SiteFooter } from '../components/SiteFooter'
+import { GuideSection } from '../components/GuideSection'
+import { googleBusinessProfileUrl, SiteFooter } from '../components/SiteFooter'
 import { SiteHeader } from '../components/SiteHeader'
 import { SunMark } from '../components/SunMark'
 import { faqQuestions } from '../data/faqs'
 import { services } from '../data/services'
 
-const pageDescription = 'Solara Cleaning Services keeps homes fresh in Pinellas County. Choose recurring, deep, or move-out cleaning and get a free quote.'
+const pageDescription = 'House cleaning services in St. Petersburg, FL. Book standard, deep, recurring, or move-out cleaning with insured, vetted cleaners. Get an instant quote.'
 
 function ShieldHeartIcon() {
   return (
@@ -118,8 +119,9 @@ function HomePage() {
         telephone: '+1-727-594-8636',
         email: 'hello@solaracleaningfl.com',
         description: 'Professional residential and small-office cleaning serving St. Petersburg and surrounding areas in Pinellas County, Florida.',
-        areaServed: { '@type': 'AdministrativeArea', name: 'Pinellas County, Florida' },
-        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Cleaning services', itemListElement: services.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.title, url: `https://solaracleaningfl.com/${service.slug}/` } })) },
+        areaServed: [{ '@type': 'City', name: 'St. Petersburg, Florida' }, { '@type': 'AdministrativeArea', name: 'Pinellas County, Florida' }],
+        sameAs: [googleBusinessProfileUrl],
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Cleaning services', itemListElement: services.map((service) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: service.title, url: `https://solaracleaningfl.com/${service.slug}` } })) },
       }).replace(/</g, '\\u003c') }} />
       <div className="announcement">
         <span>Now welcoming new recurring clients</span>
@@ -132,9 +134,9 @@ function HomePage() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy reveal reveal-one">
             <span className="mobile-home-rays" aria-hidden="true" />
-            <h1 id="hero-title">A cleaner home.<br /><em>A brighter day.</em></h1>
+            <h1 id="hero-title">House Cleaning Services <br /><em>in St. Petersburg</em></h1>
             <p className="hero-intro">
-              Proudly serving Pinellas County. Our trusted cleaners keep your home fresh and welcoming, giving you more time to enjoy what matters.
+              Solara is a local, family-owned cleaning company serving St. Petersburg and Pinellas County. Our insured, vetted cleaners bring the supplies for one-time, recurring, deep, and move-in/out cleaning.
             </p>
             <TrustFeatures />
           </div>
@@ -171,18 +173,18 @@ function HomePage() {
         <section className="services section" id="services">
           <div className="section-heading services-heading">
             <div className="services-heading-title">
-              <p className="eyebrow">Ways we can help</p>
-              <h2>An experience,<br /><em>tailored to you</em></h2>
+              <p className="eyebrow">Our cleaning services</p>
+              <h2>House cleaning,<br /><em>tailored to you</em></h2>
             </div>
             <div className="services-heading-note">
               <Sparkles size={24} aria-hidden="true" />
-              <p>Choose the level of care your space needs. Every visit comes with our detailed checklist and happy-home guarantee.</p>
+              <p>Compare our home, move, office, and post-construction cleaning services. Each page lists what is included, room by room, so you know what to expect.</p>
             </div>
           </div>
 
           <div className="service-list">
             {services.map((service) => (
-              <a className="service-card" href={`/${service.slug}/`} key={service.number}>
+              <a className="service-card" href={`/${service.slug}`} key={service.number}>
                 <div className="service-card-top">
                   <span className="service-number">{service.number}</span>
                   <span className="service-card-arrow" aria-hidden="true"><ArrowRight /></span>
@@ -208,6 +210,19 @@ function HomePage() {
             <article><span>3</span><h3>You Relax, We Clean</h3><p>We take care of the details while you enjoy coming home to a space that feels fresh, clean, and cared for.</p></article>
           </div>
         </section>
+
+        <GuideSection
+          id="local-guide"
+          eyebrow="Local cleaning guide"
+          title={<>House cleaning in<br /><em>St. Petersburg, FL</em></>}
+          intro="Whether you live in a downtown condo, a bungalow in Kenwood, or a family home near the beaches, here is how to choose the right clean and know what you will pay for."
+          items={[
+            { heading: 'Which cleaning do I need?', text: <>Choose <a href="/standard-cleaning">standard cleaning</a> for a home in good shape, <a href="/deep-cleaning">deep cleaning</a> for buildup or a first visit, and <a href="/move-in-out-cleaning">move-in/out cleaning</a> for an empty home. Not sure? Our <a href="/blog/standard-cleaning-vs-deep-cleaning">standard vs. deep cleaning guide</a> compares them.</> },
+            { heading: 'How much does it cost?', text: <>Your price depends on bedrooms, bathrooms, the type of clean, and add-ons. <a href="/recurring-cleaning">Recurring service</a> saves 15% weekly, 10% biweekly, or 5% monthly. See <a href="/blog/house-cleaning-cost-st-petersburg-fl">what affects house cleaning costs</a> or <a href="/book-now">get an instant quote</a>.</> },
+            { heading: 'What happens on cleaning day?', text: <>We arrive with supplies and follow the checklist for your service. You do not need to be home; many clients share a door code or lockbox. Clear surfaces and secure pets first, and see <a href="/blog/prepare-home-professional-cleaning">how to prepare for a cleaning</a> for more tips.</> },
+            { heading: 'Where do you clean?', text: <>We serve St. Petersburg, Gulfport, St. Pete Beach, Treasure Island, Madeira Beach, Pinellas Park, Seminole, and Largo. Visit our <a href="/service-areas">service areas page</a> or enter your ZIP code when you book to confirm availability.</> },
+          ]}
+        />
 
         <section className="reviews section" id="reviews">
           <div className="review-quote">

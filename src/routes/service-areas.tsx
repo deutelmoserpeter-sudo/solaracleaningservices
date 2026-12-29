@@ -25,7 +25,16 @@ export const Route = createFileRoute('/service-areas')({
   }),
 })
 
-const serviceAreas = ['St. Petersburg', 'Gulfport', 'St. Pete Beach', 'Treasure Island', 'Madeira Beach', 'Pinellas Park', 'Seminole', 'Largo']
+const serviceAreas = [
+  { name: 'St. Petersburg', text: 'House cleaning for condos, bungalows, and family homes across the city, from downtown and Old Northeast to Kenwood and Shore Acres. Office cleaning is available too.' },
+  { name: 'Gulfport', text: 'One-time and recurring cleaning for cottages, condos, and waterfront homes. Tell us about older wood floors or delicate finishes when you book.' },
+  { name: 'St. Pete Beach', text: 'Cleaning for full-time homes, seasonal condos, and vacation rentals. Share gate, elevator, and parking details so your appointment can start on time.' },
+  { name: 'Treasure Island', text: 'Help with sandy floors, busy bathrooms, and homes that host visitors. A deep clean is a useful reset at the end of a busy season.' },
+  { name: 'Madeira Beach', text: 'Standard, deep, and vacation rental cleaning near the Gulf. For turnovers, confirm checkout times, linens, and supplies with us first.' },
+  { name: 'Pinellas Park', text: 'Regular house cleaning for busy households, plus move-in and move-out cleaning for renters, owners, and property managers.' },
+  { name: 'Seminole', text: 'Weekly, biweekly, or monthly cleaning that keeps kitchens, bathrooms, and floors under control in family homes, condos, and townhomes.' },
+  { name: 'Largo', text: 'Home, move, and small-office cleaning. Enter your ZIP code when booking to confirm that your part of Largo is within range.' },
+]
 
 function ServiceAreasPage() {
   const pageUrl = 'https://solaracleaningfl.com/service-areas'
@@ -58,7 +67,7 @@ function ServiceAreasPage() {
             <p>From homes in St. Petersburg and Gulfport to beach communities along the Gulf, our team brings reliable, detail-minded cleaning to these local areas:</p>
           </div>
           <ul className="area-list">
-            {serviceAreas.map((area) => <li key={area}><MapPin size={18} aria-hidden="true" /> {area}</li>)}
+            {serviceAreas.map((area) => <li key={area.name}><MapPin size={18} aria-hidden="true" /><div><h3>{area.name}</h3><p>{area.text}</p></div></li>)}
           </ul>
         </section>
 
@@ -70,7 +79,7 @@ function ServiceAreasPage() {
           <div className="other-service-links">
             {services.map((service) => {
               const Icon = service.icon
-              return <a href={`/${service.slug}/`} key={service.slug}><Icon size={22} aria-hidden="true" /><span>{service.title}</span><ArrowRight size={19} /></a>
+              return <a href={`/${service.slug}`} key={service.slug}><Icon size={22} aria-hidden="true" /><span>{service.title}</span><ArrowRight size={19} /></a>
             })}
           </div>
         </section>

@@ -61,8 +61,8 @@ function AboutPage() {
           <div className="about-page-rays" aria-hidden="true" />
           <div className="about-page-heading reveal reveal-one">
             <p className="eyebrow"><Sparkles size={16} /> Care you can feel</p>
-            <h1 id="about-title">Clean homes.<br /><em>Kind humans.</em></h1>
-            <p>Solara brings reliable, detail-minded cleaning to Tampa Bay homes so your space feels cared for and your day feels a little lighter.</p>
+            <h1 id="about-title">Local House Cleaners <br /><em>in St. Petersburg</em></h1>
+            <p>Solara Cleaning Services is a family-owned company cleaning homes and small offices across St. Petersburg and Pinellas County, with insured, vetted cleaners and all supplies included.</p>
             <a className="button button-dark" href="/book-now">BOOK NOW <ArrowRight size={18} /></a>
           </div>
 
@@ -85,7 +85,8 @@ function AboutPage() {
           <div className="about-copy">
             <p className="lead">Solara Cleaning was built around one simple belief: a clean home should make life easier, not add another thing to your to-do list.</p>
             <p>As a local, family-owned company serving St. Petersburg, we created Solara to bring a higher standard of residential cleaning—one built on reliability, attention to detail, and genuine care. Our team is carefully vetted, insured, and trained to our standards, treating every home with the same respect and care we’d want for our own.</p>
-            <p>We bring the supplies, handle the details, and leave you with more time to enjoy the things that matter most.</p>
+            <p>We offer <a href="/standard-cleaning">standard</a>, <a href="/deep-cleaning">deep</a>, <a href="/recurring-cleaning">recurring</a>, and <a href="/move-in-out-cleaning">move-in/out cleaning</a>, along with <a href="/office-cleaning">office</a> and <a href="/post-construction-cleaning">post-construction cleaning</a>. Every service has a published checklist, so you can see what is covered before you book.</p>
+            <p>Our office is open from 8 AM to 8 PM. If something needs attention after a visit, tell us within 24 hours so we can review it and work on a solution.</p>
             <ul className="check-list">
               <li><Check size={17} /> The same familiar faces whenever possible</li>
               <li><Check size={17} /> Clear communication before and after each visit</li>

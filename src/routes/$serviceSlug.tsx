@@ -1,18 +1,25 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, notFound } from '@tanstack/react-router'
 import { ArrowLeft, ArrowRight, Check, Sparkles } from 'lucide-react'
 
 import { SiteHeader } from '../components/SiteHeader'
 import { SiteFooter } from '../components/SiteFooter'
 import { SunMark } from '../components/SunMark'
 import { FaqList } from '../components/FaqList'
+import { GuideSection } from '../components/GuideSection'
+import { getBlogPost } from '../data/blog'
+import { serviceGuides } from '../data/serviceGuides'
 import { getServiceBySlug, services } from '../data/services'
 
 export const Route = createFileRoute('/$serviceSlug')({
+  loader: ({ params }) => {
+    if (!getServiceBySlug(params.serviceSlug)) throw notFound()
+  },
   component: ServicePage,
+  notFoundComponent: ServiceNotFound,
   head: ({ params }) => {
     const service = getServiceBySlug(params.serviceSlug)
-    if (!service) return { meta: [{ title: 'Service Not Found | Solara Cleaning' }, { name: 'robots', content: 'noindex' }] }
-    const url = `https://solaracleaningfl.com/${service.slug}/`
+    if (!service) return { meta: [{ title: 'Page Not Found | Solara Cleaning' }, { name: 'robots', content: 'noindex' }] }
+    const url = `https://solaracleaningfl.com/${service.slug}`
     return {
       meta: [
         { title: service.seoTitle },
@@ -28,32 +35,35 @@ export const Route = createFileRoute('/$serviceSlug')({
   },
 })
 
+function ServiceNotFound() {
+  return (
+    <div className="site-shell service-page-shell">
+      <SiteHeader />
+      <main className="service-not-found">
+        <SunMark />
+        <p className="eyebrow">Page not found</p>
+        <h1>That page isn’t here.</h1>
+        <a className="button button-dark" href="/#services">View all cleaning services <ArrowRight size={18} /></a>
+      </main>
+    </div>
+  )
+}
+
 function ServicePage() {
   const { serviceSlug } = Route.useParams()
   const service = getServiceBySlug(serviceSlug)
 
-  if (!service) {
-    return (
-      <div className="site-shell service-page-shell">
-        <SiteHeader />
-        <main className="service-not-found">
-          <SunMark />
-          <p className="eyebrow">Service guide</p>
-          <h1>That service page isn’t here.</h1>
-          <a className="button button-dark" href="/#services">View all services <ArrowRight size={18} /></a>
-        </main>
-      </div>
-    )
-  }
+  if (!service) return <ServiceNotFound />
 
   const ServiceIcon = service.icon
+  const guide = serviceGuides[service.slug]
   const GuideItemIcon = service.slug === 'recurring-cleaning' ? ArrowRight : Check
   const imageDimensions: Record<string, [number, number]> = {
     'standard-cleaning': [540, 360], 'deep-cleaning': [540, 360], 'recurring-cleaning': [540, 360],
     'move-in-out-cleaning': [540, 360], 'office-cleaning': [540, 360], 'post-construction-cleaning': [540, 360],
   }
   const [imageWidth, imageHeight] = imageDimensions[service.slug]
-  const pageUrl = `https://solaracleaningfl.com/${service.slug}/`
+  const pageUrl = `https://solaracleaningfl.com/${service.slug}`
   const guideCopy = ({
     'deep-cleaning': { title: 'A deeper reset.', subtitle: 'Room by room.', intro: 'We go beyond routine upkeep to address buildup, edges, fixtures, and overlooked spaces throughout the home.', note: ['More than maintenance', 'Deep Cleaning includes the routine Standard Cleaning scope plus added time for buildup, detailed surfaces, edges, fixtures, and frequently overlooked areas.'], fit: 'Best for a home that needs more than routine upkeep.' },
     'recurring-cleaning': { title: 'Consistent care.', subtitle: 'Built around you.', intro: 'Each visit follows a familiar scope while keeping your household’s priorities and preferred schedule at the center of the plan.', note: ['Care that stays consistent', 'Your room-by-room scope, preferred frequency, and household priorities create a reliable rhythm from one appointment to the next.'], fit: 'Best for a home that feels better with dependable, ongoing care.' },
@@ -80,7 +90,7 @@ function ServicePage() {
           <div className="service-detail-copy">
             <a className="service-back-link" href="/#services"><ArrowLeft size={17} /> All services</a>
             <p className="eyebrow"><Sparkles size={17} /> Solara service guide</p>
-            <h1>{service.h1}</h1>
+            <h1>{service.h1.replace('St. ', 'St.\u00a0')}</h1>
             <p>{service.intro}</p>
             <div className="hero-actions">
               <a className="button button-dark" href="/book-now">BOOK NOW <ArrowRight size={18} /></a>
@@ -190,6 +200,19 @@ function ServicePage() {
           )}
         </section>
 
+        <GuideSection
+          id="service-guide"
+          eyebrow="Before you book"
+          title={guide.title}
+          intro={guide.intro}
+          items={guide.items}
+          linksLabel="Helpful guides"
+          links={guide.relatedPosts.flatMap((slug) => {
+            const post = getBlogPost(slug)
+            return post ? [{ href: `/blog/${slug}`, label: post.title }] : []
+          })}
+        />
+
         <section className="service-faq section" aria-labelledby="service-faq-title">
           <div className="service-faq-heading">
             <p className="eyebrow">Helpful details</p>
@@ -208,7 +231,7 @@ function ServicePage() {
             {services.filter((item) => item.slug !== service.slug).map((item) => {
               const OtherIcon = item.icon
               return (
-                <a href={`/${item.slug}/`} key={item.slug}>
+                <a href={`/${item.slug}`} key={item.slug}>
                   <OtherIcon size={22} aria-hidden="true" />
                   <span>{item.title}</span>
                   <ArrowRight size={19} />
