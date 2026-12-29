@@ -197,6 +197,12 @@ img { display: block; max-width: 100%; }
 .about-story-intro h2 em { color: var(--sea); }
 .about-page-story .about-copy .lead { margin-top: 0; }
 .about-values { background: var(--white); }
+.about-page-shell .guide-section { background: var(--beige); }
+.about-areas { background: var(--white); }
+.about-areas > div { display: grid; grid-template-columns: .8fr 1.2fr; align-items: start; gap: clamp(35px, 7vw, 110px); }
+.about-areas h2, .about-page-shell .service-faq h2 { font-size: clamp(42px, 4.6vw, 72px); line-height: 1; }
+.about-areas-copy p { margin: 0 0 20px; font-size: 17px; line-height: 1.75; }
+.about-areas-copy p a { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .about-values-heading { display: grid; grid-template-columns: .65fr 1.35fr; align-items: end; gap: 45px; }
 .about-values-grid { margin-top: 60px; display: grid; grid-template-columns: repeat(3, 1fr); border: 2px solid var(--ink); background: var(--paper); box-shadow: 12px 12px 0 var(--sun); }
 .about-values-grid article { min-height: 310px; padding: 38px; border-right: 2px solid var(--ink); }
@@ -577,7 +583,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
 .discount-book { margin: 0 14px; padding: 11px 0 13px; display: flex; align-items: center; justify-content: center; gap: 6px; border-top: 2px dashed var(--line); font-size: 14px; font-weight: 700; }
 .discount-book svg { transition: transform .2s ease; }
 .recurring-discounts a:hover .discount-book svg { transform: translateX(4px); }
-.discount-tag { position: absolute; top: -15px; left: -9px; padding: 5px 9px; border: 2px solid var(--ink); background: var(--palm-dark); color: var(--white); font-size: 11px; font-weight: 700; line-height: 1.2; white-space: nowrap; transform: rotate(-4deg); }
+.discount-tag { position: absolute; top: -19px; left: 50%; padding: 5px 9px; border: 2px solid var(--ink); background: var(--palm-dark); color: var(--white); font-size: 11px; font-weight: 700; line-height: 1.2; white-space: nowrap; transform: translateX(-50%) rotate(-3deg); }
 @media (min-width: 981px) and (max-width: 1150px) {
   .recurring-discounts { padding-right: 26px; gap: 14px; }
 }
@@ -853,7 +859,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .discount-name { font-size: clamp(21px, 6.6vw, 30px); }
   .recurring-discounts strong { padding: 16px 2px 12px; gap: 3px; font-size: clamp(42px, 13.5vw, 72px); }
   .discount-book { margin: 0 9px; }
-  .discount-tag { left: -6px; padding: 4px 6px; font-size: 10px; }
+  .discount-tag { padding: 4px 6px; font-size: 10px; }
   .hero-actions { flex-direction: column; align-items: stretch; gap: 15px; }
   .hero-actions .text-link { align-self: flex-start; }
   .trust-row { grid-template-columns: 1fr 1fr; }
@@ -877,7 +883,7 @@ footer { padding: 75px clamp(24px, 7vw, 120px) 28px; display: grid; grid-templat
   .service-detail-copy h1 { font-size: 44px; line-height: .96; }
   .service-areas-hero h1 { font-size: 52px; }
   .area-list { grid-template-columns: 1fr; }
-  .guide-heading, .guide-grid, .location-overview, .location-services, .location-routine { grid-template-columns: 1fr; }
+  .guide-heading, .guide-grid, .about-areas > div, .location-overview, .location-services, .location-routine { grid-template-columns: 1fr; }
   .location-compare table { font-size: 12px; }
   .location-compare th, .location-compare td { padding: 12px 7px; }
   .location-facts { padding: 26px 22px; }

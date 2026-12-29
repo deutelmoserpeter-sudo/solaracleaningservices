@@ -107,7 +107,7 @@ function ServicePage() {
                       <span className="discount-name">{discount.name}</span>{' '}
                       <strong>{discount.percent}<span>% <em>off</em></span></strong>{' '}
                       <span className="discount-book">Book <ArrowRight size={16} aria-hidden="true" /></span>
-                      {discount.name === 'Weekly' && <span className="discount-tag">Biggest savings</span>}
+                      {discount.name === 'Biweekly' && <span className="discount-tag">Most popular</span>}
                     </a>
                   </li>
                 ))}

@@ -10,6 +10,7 @@ import { getBlogPost } from '../data/blog'
 import type { CityLocation } from '../data/locations'
 import { getLocationBySlug } from '../data/locations'
 import { locationDetails } from '../data/locationDetails'
+import { locationExtras } from '../data/locationExtras'
 import { cleaningComparison } from '../data/serviceGuides'
 import { getServiceBySlug } from '../data/services'
 
@@ -67,7 +68,8 @@ function LocationPage() {
 
   const { name } = location
   const details = locationDetails[location.slug]
-  const faqs = [...location.faqs, ...details.faqs]
+  const extras = locationExtras[location.slug]
+  const faqs = [...location.faqs, ...details.faqs, extras.faq]
   const pageUrl = `${siteUrl}/service-areas/${location.slug}`
   const heading = getHeading(location)
   const structuredData = [
@@ -150,6 +152,16 @@ function LocationPage() {
           </div>
           <a className="text-link service-area-link" href="/#services">Compare all cleaning services <ArrowRight size={17} /></a>
         </section>
+
+        <GuideSection
+          id="more-services"
+          eyebrow="More ways we can help"
+          title={`More cleaning services in ${name}`}
+          items={extras.options.map(({ slug, heading: optionHeading, text }) => ({
+            heading: optionHeading,
+            text: <>{text} <a href={`/${slug}`}>See the {getServiceBySlug(slug)?.title.toLowerCase()} checklist</a>.</>,
+          }))}
+        />
 
         <section className="location-compare section" aria-labelledby="compare-title">
           <h2 id="compare-title">What each clean includes</h2>
