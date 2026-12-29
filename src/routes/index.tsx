@@ -9,7 +9,6 @@ import {
 import { useEffect, useState } from 'react'
 
 import { FaqList } from '../components/FaqList'
-import { GuideSection } from '../components/GuideSection'
 import { googleBusinessProfileUrl, SiteFooter } from '../components/SiteFooter'
 import { SiteHeader } from '../components/SiteHeader'
 import { SunMark } from '../components/SunMark'
@@ -43,9 +42,9 @@ export const Route = createFileRoute('/')({
   component: HomePage,
   head: () => ({
     meta: [
-      { title: '#1 House Cleaning Service in St. Petersburg, FL | Solara' },
+      { title: 'House Cleaning Services in St. Petersburg, FL | Solara' },
       { name: 'description', content: pageDescription },
-      { property: 'og:title', content: '#1 House Cleaning Service in St. Petersburg, FL | Solara' },
+      { property: 'og:title', content: 'House Cleaning Services in St. Petersburg, FL | Solara' },
       { property: 'og:description', content: pageDescription },
       { name: 'twitter:description', content: pageDescription },
       { property: 'og:type', content: 'website' },
@@ -135,7 +134,7 @@ function HomePage() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy reveal reveal-one">
             <span className="mobile-home-rays" aria-hidden="true" />
-            <h1 id="hero-title">#1 House Cleaning Service <br /><em>in St.&nbsp;Petersburg</em></h1>
+            <h1 id="hero-title">House Cleaning Services <br /><em>in St.&nbsp;Petersburg</em></h1>
             <p className="hero-intro">
               Solara is a local, family-owned cleaning company serving St. Petersburg and Pinellas County. Our insured, vetted cleaners bring the supplies for one-time, recurring, deep, and move-in/out cleaning.
             </p>
@@ -211,19 +210,6 @@ function HomePage() {
             <article><span>3</span><h3>You Relax, We Clean</h3><p>We take care of the details while you enjoy coming home to a space that feels fresh, clean, and cared for.</p></article>
           </div>
         </section>
-
-        <GuideSection
-          id="local-guide"
-          eyebrow="Local cleaning guide"
-          title={<>House cleaning in<br /><em>St. Petersburg, FL</em></>}
-          intro="Whether you live in a downtown condo, a bungalow in Kenwood, or a family home near the beaches, here is how to choose the right clean and know what you will pay for."
-          items={[
-            { heading: 'Which cleaning do I need?', text: <>Choose <a href="/standard-cleaning">standard cleaning</a> for a home in good shape, <a href="/deep-cleaning">deep cleaning</a> for buildup or a first visit, and <a href="/move-in-out-cleaning">move-in/out cleaning</a> for an empty home. Not sure? Our <a href="/blog/standard-cleaning-vs-deep-cleaning">standard vs. deep cleaning guide</a> compares them.</> },
-            { heading: 'How much does it cost?', text: <>Your price depends on bedrooms, bathrooms, the type of clean, and add-ons. <a href="/recurring-cleaning">Recurring service</a> saves 15% weekly, 10% biweekly, or 5% monthly. See <a href="/blog/house-cleaning-cost-st-petersburg-fl">what affects house cleaning costs</a> or <a href="/book-now">get an instant quote</a>.</> },
-            { heading: 'What happens on cleaning day?', text: <>We arrive with supplies and follow the checklist for your service. You do not need to be home; many clients share a door code or lockbox. Clear surfaces and secure pets first, and see <a href="/blog/prepare-home-professional-cleaning">how to prepare for a cleaning</a> for more tips.</> },
-            { heading: 'Where do you clean?', text: <>We serve St. Petersburg, St. Pete Beach, Treasure Island, Tierra Verde, Madeira Beach, Clearwater, Largo, Pinellas Park, Seminole, Gulfport, Kenneth City, Belleair, Belleair Bluffs, Indian Rocks Beach, and South Pasadena. Visit our <a href="/service-areas">service areas page</a> or enter your ZIP code when you book to confirm availability.</> },
-          ]}
-        />
 
         <section className="reviews section" id="reviews">
           <div className="review-quote">
