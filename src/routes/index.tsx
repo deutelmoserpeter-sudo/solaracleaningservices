@@ -134,7 +134,7 @@ function HomePage() {
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy reveal reveal-one">
             <span className="mobile-home-rays" aria-hidden="true" />
-            <h1 id="hero-title">House Cleaning Services <br /><em>in St.&nbsp;Petersburg</em></h1>
+            <h1 id="hero-title">House Cleaning <br />Services <br /><em>in St.&nbsp;Petersburg</em></h1>
             <p className="hero-intro">
               Solara is a local, family-owned cleaning company serving St. Petersburg and Pinellas County. Our insured, vetted cleaners bring the supplies for one-time, recurring, deep, and move-in/out cleaning.
             </p>
@@ -238,7 +238,7 @@ function HomePage() {
           <div className="review-side">
             <p className="eyebrow">Google reviews</p>
             <h2>Loved by busy<br /><em>local households.</em></h2>
-            <div className="review-stat"><strong className="google-rating">5.0 ★ (24 Google reviews)</strong></div>
+            <div className="review-stat"><strong className="google-rating">5.0 ★ (25 Google reviews)</strong></div>
             <div className="review-stat"><strong>100%</strong><span>Insured &amp; Vetted</span></div>
             <a className="button button-dark google-reviews-link" href={googleReviewsUrl} target="_blank" rel="noreferrer">READ ALL REVIEWS ON GOOGLE <ArrowRight size={17} /></a>
             <small className="google-attribution">Reviews provided by Google Maps</small>
